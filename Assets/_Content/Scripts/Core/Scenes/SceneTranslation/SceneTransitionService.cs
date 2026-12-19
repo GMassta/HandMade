@@ -1,3 +1,4 @@
+using System;
 using System.Threading;
 using Core.Ui;
 using Cysharp.Threading.Tasks;
@@ -41,6 +42,7 @@ namespace Core.Scenes.SceneTranslation
         private async UniTask TransitionCoreAsync(string sceneId, CancellationToken ct)
         {
             var loadingWindow = await _uiService.ShowLoadingAsync(CoreWindowIds.Loading, null, ct);
+            await UniTask.DelayFrame(2, PlayerLoopTiming.PostLateUpdate, ct);
 
             await _uiService.CloseAllPopupsAsync(ct);
             await _uiService.CloseMainAsync(ct);
@@ -48,13 +50,21 @@ namespace Core.Scenes.SceneTranslation
             await _sceneLoadingService.LoadSceneAsync(sceneId, ct);
 
             var definition = _sceneLoadingService.CurrentDefinition;
+            var sceneScope = _sceneLoadingService.CurrentSceneScope;
+
+            if (sceneScope != null && sceneScope.Container != null &&
+                sceneScope.Container.TryResolve<ISceneStartup>(out var startup))
+                await startup.WaitStartupAsync(ct);
+
             if (definition.HasMainUi)
             {
-                var sceneScope = _sceneLoadingService.CurrentSceneScope;
-                var resolver = sceneScope != null ? sceneScope.Container : _rootResolver;
-                await _uiService.ShowMainAsync(definition.MainWindowId, resolver, ct);
+                if (sceneScope == null || sceneScope.Container == null)
+                    throw new InvalidOperationException($"Сцена '{sceneId}' должна содержать активный наследник SceneLifetimeScope");
+
+                await _uiService.ShowMainAsync(definition.MainWindowId, sceneScope.Container, ct);
             }
 
+            await UniTask.DelayFrame(2, PlayerLoopTiming.PostLateUpdate, ct);
             await _uiService.CloseLoadingAsync(loadingWindow, ct);
         }
     }

@@ -44,14 +44,10 @@ namespace Core.Scenes
             using (LifetimeScope.EnqueueParent(_rootScope))
             {
                 var handle = definition.SceneReference.LoadSceneAsync(LoadSceneMode.Additive);
+                var progress = Progress.Create<float>(value =>
+                    _progressPublisher.Publish(new SceneLoadProgress(Math.Clamp(value, 0f, 0.9f))));
 
-                while (!handle.IsDone)
-                {
-                    _progressPublisher.Publish(new SceneLoadProgress(Math.Clamp(handle.PercentComplete, 0f, 0.9f)));
-                    await UniTask.Yield(PlayerLoopTiming.Update, ct);
-                }
-
-                _currentSceneInstance = handle.Result;
+                _currentSceneInstance = await handle.ToUniTask(progress, PlayerLoopTiming.Update, ct);
             }
 
             CurrentDefinition = definition;
