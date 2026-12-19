@@ -1,0 +1,17 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9859915694274f10a3c4f4fc541f2c18, type: 3}
+  m_Name: SceneCatalog
+  m_EditorClassIdentifier: Assembly-CSharp::_Content.Scripts.Core.Scenes.SceneCatalog
+  scenes:
+  - {fileID: 11400000, guid: 64128019e29b55149aeb46d423eb50ba, type: 2}
+  - {fileID: 11400000, guid: faae628cc0ae5b646a0a8a26bb5bf049, type: 2}

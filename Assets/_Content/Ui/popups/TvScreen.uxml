@@ -1,0 +1,10 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" editor-extension-mode="False">
+    <Style src="project://database/Assets/_Content/Ui/styles/GameStyle.uss?fileID=7433441132597879392&amp;guid=7bf7af756dbdd8d4db903bb6c0abd9b7&amp;type=3#GameStyle"/>
+    <ui:VisualElement style="flex-grow: 1; background-color: rgba(0, 0, 0, 0.54); align-items: center; align-self: stretch; justify-content: center;">
+        <ui:VisualElement name="panel" class="panel popup_day_end tv_panel">
+            <ui:VisualElement name="content" class="panel_content" style="align-self: center; width: 583px;">
+                <ui:VisualElement name="screen" style="flex-grow: 1; background-image: url(&quot;project://database/Assets/_Content/Materials/VideoPlayer.renderTexture?fileID=8400000&amp;guid=c51786aa6e372014c94ea37fe5956a59&amp;type=2#VideoPlayer&quot;); justify-content: space-between; align-items: center; align-self: stretch; margin-top: 28px; margin-bottom: 30px; border-top-left-radius: 44px; border-top-right-radius: 44px; border-bottom-right-radius: 44px; border-bottom-left-radius: 44px; margin-left: -9px; margin-right: -9px; visibility: visible;"/>
+            </ui:VisualElement>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

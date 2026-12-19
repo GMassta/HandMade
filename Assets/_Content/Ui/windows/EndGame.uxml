@@ -1,0 +1,101 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" editor-extension-mode="False">
+    <Style src="project://database/Assets/_Content/Ui/styles/GameStyle.uss?fileID=7433441132597879392&amp;guid=7bf7af756dbdd8d4db903bb6c0abd9b7&amp;type=3#GameStyle"/>
+    <ui:VisualElement name="screen" picking-mode="Ignore" style="flex-grow: 1; background-color: rgb(28, 28, 28);">
+        <ui:VisualElement name="statistic" picking-mode="Ignore" style="flex-grow: 1; display: flex;">
+            <ui:VisualElement picking-mode="Ignore" style="flex-grow: 1; justify-content: flex-start; align-items: center; padding-top: 62px; align-self: center;">
+                <ui:VisualElement name="VisualElement" style="flex-grow: 1; align-items: center; align-self: stretch; width: 1047px;">
+                    <ui:Label text="Статистика" class="message statistic_label">
+                        <Bindings>
+                            <UnityEngine.Localization.LocalizedString property="text" table="GUID:30902331897bbb7478dded8c586b27ab" entry="Id(24642779521998848)"/>
+                        </Bindings>
+                    </ui:Label>
+                    <ui:VisualElement class="statistic_box" style="flex-grow: 0; flex-direction: row; align-self: stretch; align-items: flex-start; justify-content: space-evenly; align-content: auto;">
+                        <ui:Label text="Дней прожито" name="Label" class="message statistic_label">
+                            <Bindings>
+                                <UnityEngine.Localization.LocalizedString property="text" table="GUID:30902331897bbb7478dded8c586b27ab" entry="Id(24642857317949440)"/>
+                            </Bindings>
+                        </ui:Label>
+                        <ui:VisualElement style="flex-grow: 1;"/>
+                        <ui:Label text="100" name="stat_days" class="message statistic_label"/>
+                    </ui:VisualElement>
+                    <ui:VisualElement class="statistic_box" style="flex-grow: 0; flex-direction: row; align-self: stretch; align-items: flex-start; justify-content: space-evenly; align-content: auto;">
+                        <ui:Label text="Карма" name="Label" class="message statistic_label">
+                            <Bindings>
+                                <UnityEngine.Localization.LocalizedString property="text" table="GUID:30902331897bbb7478dded8c586b27ab" entry="Id(24642939945738240)"/>
+                            </Bindings>
+                        </ui:Label>
+                        <ui:VisualElement style="flex-grow: 1;"/>
+                        <ui:Label text="100" name="stat_karma" class="message statistic_label"/>
+                    </ui:VisualElement>
+                    <ui:VisualElement class="statistic_box" style="flex-grow: 0; flex-direction: row; align-self: stretch; align-items: flex-start; justify-content: space-evenly; align-content: auto;">
+                        <ui:Label text="Казна" name="Label" class="message statistic_label">
+                            <Bindings>
+                                <UnityEngine.Localization.LocalizedString property="text" table="GUID:30902331897bbb7478dded8c586b27ab" entry="Id(24642979661602816)"/>
+                            </Bindings>
+                        </ui:Label>
+                        <ui:VisualElement style="flex-grow: 1;"/>
+                        <ui:Label text="100" name="stat_gold" class="message statistic_label"/>
+                    </ui:VisualElement>
+                    <ui:VisualElement name="VisualElement" class="statistic_box" style="flex-grow: 0; flex-direction: row; align-self: stretch; align-items: flex-start; justify-content: space-evenly; align-content: auto;">
+                        <ui:Label text="Казна" name="Label" class="message statistic_label">
+                            <Bindings>
+                                <UnityEngine.Localization.LocalizedString property="text" table="GUID:30902331897bbb7478dded8c586b27ab" entry="Id(24643007008464896)"/>
+                            </Bindings>
+                        </ui:Label>
+                        <ui:VisualElement style="flex-grow: 1;"/>
+                        <ui:Label text="100" name="stat_gold_lose" class="message statistic_label"/>
+                    </ui:VisualElement>
+                    <ui:VisualElement class="statistic_box" style="flex-grow: 0; flex-direction: row; align-self: stretch; align-items: flex-start; justify-content: space-evenly; align-content: auto;">
+                        <ui:Label text="Статус города" name="Label" class="message statistic_label">
+                            <Bindings>
+                                <UnityEngine.Localization.LocalizedString property="text" table="GUID:30902331897bbb7478dded8c586b27ab" entry="Id(24643115519303680)"/>
+                            </Bindings>
+                        </ui:Label>
+                        <ui:VisualElement style="flex-grow: 1;"/>
+                        <ui:Label text="100" name="stat_city" class="message statistic_label"/>
+                    </ui:VisualElement>
+                    <ui:VisualElement class="statistic_box" style="flex-grow: 0; flex-direction: row; align-self: stretch; align-items: flex-start; justify-content: space-evenly; align-content: auto;">
+                        <ui:Label text="Настроение" name="Label" class="message statistic_label">
+                            <Bindings>
+                                <UnityEngine.Localization.LocalizedString property="languageDirection" table="GUID:30902331897bbb7478dded8c586b27ab" entry="Id(24643088302465024)"/>
+                            </Bindings>
+                        </ui:Label>
+                        <ui:VisualElement style="flex-grow: 1;"/>
+                        <ui:Label text="100" name="stat_mood" class="message statistic_label"/>
+                    </ui:VisualElement>
+                    <ui:VisualElement class="statistic_box" style="flex-grow: 0; flex-direction: row; align-self: stretch; align-items: flex-start; justify-content: space-evenly; align-content: auto;">
+                        <ui:Label text="Всего войнов" name="Label" class="message statistic_label">
+                            <Bindings>
+                                <UnityEngine.Localization.LocalizedString property="text" table="GUID:30902331897bbb7478dded8c586b27ab" entry="Id(24643141033254912)"/>
+                            </Bindings>
+                        </ui:Label>
+                        <ui:VisualElement style="flex-grow: 1;"/>
+                        <ui:Label text="100" name="stat_army" class="message statistic_label"/>
+                    </ui:VisualElement>
+                    <ui:VisualElement class="statistic_box" style="flex-grow: 0; flex-direction: row; align-self: stretch; align-items: flex-start; justify-content: space-evenly; align-content: auto;">
+                        <ui:Label text="Максимальное население" name="Label" class="message statistic_label">
+                            <Bindings>
+                                <UnityEngine.Localization.LocalizedString property="text" table="GUID:30902331897bbb7478dded8c586b27ab" entry="Id(24643043335331840)"/>
+                            </Bindings>
+                        </ui:Label>
+                        <ui:VisualElement style="flex-grow: 1;"/>
+                        <ui:Label text="100" name="stat_people" class="message statistic_label"/>
+                    </ui:VisualElement>
+                </ui:VisualElement>
+            </ui:VisualElement>
+            <ui:VisualElement picking-mode="Ignore" style="align-items: center;">
+                <ui:Button text="" name="exit_btn" class="button">
+                    <Bindings>
+                        <UnityEngine.Localization.LocalizedString property="text" table="GUID:30902331897bbb7478dded8c586b27ab" entry="Id(2068479122665472)"/>
+                    </Bindings>
+                </ui:Button>
+            </ui:VisualElement>
+        </ui:VisualElement>
+        <ui:VisualElement name="cinema" picking-mode="Position" style="flex-grow: 1; background-image: url(&quot;project://database/Assets/_Content/Materials/VideoPlayer.renderTexture?fileID=8400000&amp;guid=c51786aa6e372014c94ea37fe5956a59&amp;type=2#VideoPlayer&quot;); justify-content: flex-end; display: none;">
+            <ui:VisualElement picking-mode="Ignore">
+                <ui:Label text="Label" name="message" picking-mode="Ignore" class="message" style="-unity-font-style: bold; color: rgb(255, 255, 255); -unity-text-align: upper-center; height: 194px;"/>
+                <ui:Label text="skip" name="next" picking-mode="Ignore" class="message" style="-unity-font-style: bold; color: rgb(255, 255, 255); -unity-text-align: lower-right; height: 194px; position: absolute; align-self: flex-end; padding-bottom: 15px; padding-right: 15px;"/>
+            </ui:VisualElement>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

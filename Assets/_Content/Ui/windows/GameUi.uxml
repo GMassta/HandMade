@@ -1,0 +1,102 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" editor-extension-mode="False">
+    <Style src="project://database/Assets/_Content/Ui/styles/GameStyle.uss?fileID=7433441132597879392&amp;guid=7bf7af756dbdd8d4db903bb6c0abd9b7&amp;type=3#GameStyle"/>
+    <ui:VisualElement name="VisualElement" style="flex-grow: 1; align-items: flex-end;">
+        <ui:VisualElement style="flex-grow: 0; flex-direction: row; flex-shrink: 1; align-content: flex-start; align-self: stretch;">
+            <ui:VisualElement picking-mode="Ignore" style="flex-grow: 1; justify-content: center; align-items: center; align-self: stretch; align-content: flex-start;">
+                <ui:VisualElement name="days-left" picking-mode="Ignore" class="day_left_hide" style="flex-grow: 0; flex-direction: row; background-image: url(&quot;project://database/Assets/_Content/Textures/UI/DaysLeftUi.png?fileID=2800000&amp;guid=0eb10dc2ff36f0a43a190b2bce11762d&amp;type=3#DaysLeftUi&quot;); width: 565px; height: 129px; padding-left: 0; align-self: flex-start;">
+                    <ui:Label text="100" name="days-value" class="message" style="align-self: center; align-items: flex-start; font-size: 45px; -unity-font-style: normal; color: rgb(55, 55, 55); padding-bottom: 17px; width: 145px; text-overflow: clip; white-space: nowrap; -unity-text-auto-size: best-fit 10px 45px; -unity-text-generator: advanced; -unity-text-align: middle-right; padding-left: 10px; padding-right: 10px;"/>
+                    <ui:Label text="DAYS LEFT" name="" class="message" style="align-self: center; align-items: flex-start; font-size: 45px; -unity-font-style: normal; color: rgb(55, 55, 55); padding-bottom: 17px; width: 289px; text-overflow: clip; white-space: nowrap; -unity-text-auto-size: best-fit 10px 45px; -unity-text-generator: advanced; -unity-text-align: middle-left; padding-left: 10px; padding-right: 10px;">
+                        <Bindings>
+                            <UnityEngine.Localization.LocalizedString property="text" table="GUID:30902331897bbb7478dded8c586b27ab" entry="Id(16587415552)"/>
+                        </Bindings>
+                    </ui:Label>
+                </ui:VisualElement>
+            </ui:VisualElement>
+            <ui:Button text="" name="exit-button" class="menu_btn" style="margin-top: 16px; margin-right: 21px;"/>
+        </ui:VisualElement>
+        <ui:VisualElement name="game-dialog" picking-mode="Position" class="dialog_hide" style="flex-grow: 1; position: absolute; width: 1011px; height: 450px; top: 51px; right: 140px; padding-left: 38px; padding-right: 15px; padding-top: 15px; padding-bottom: 125px; background-image: url(&quot;project://database/Assets/_Content/Textures/UI/BigDialogCloud.png?fileID=2800000&amp;guid=9adcaaca4c9acaf41a2161f512a04158&amp;type=3#BigDialogCloud&quot;);">
+            <ui:Label text="" name="dialog-character" picking-mode="Ignore" class="message" style="-unity-font-style: normal; font-size: 52px; color: rgb(51, 51, 51); margin-left: 73px; margin-right: 106px;"/>
+            <ui:Label text="" name="dialog-message" picking-mode="Ignore" class="message" style="color: rgb(99, 63, 33); margin-right: 82px; -unity-font-definition: url(&quot;project://database/Assets/_Content/Fonts/Geologica-VariableFont_CRSV,SHRP,slnt,wght.ttf?fileID=12800000&amp;guid=d48211ce94de5de438f512fb2c860d1b&amp;type=3#Geologica-VariableFont_CRSV,SHRP,slnt,wght&quot;); -unity-text-align: upper-left; text-overflow: clip; white-space: pre-wrap; -unity-text-auto-size: best-fit 30px 38px; -unity-text-generator: advanced; margin-left: 29px; flex-grow: 1; flex-shrink: 1; font-size: 38px; -unity-font-style: bold;"/>
+        </ui:VisualElement>
+        <ui:VisualElement name="game-answer" picking-mode="Ignore" class="dialog_hide" style="flex-grow: 1; position: absolute; width: 240px; height: 207px; top: 439px; right: auto; padding-left: 38px; padding-right: 15px; padding-top: 15px; padding-bottom: 15px; background-image: url(&quot;project://database/Assets/_Content/Textures/UI/MiniDialogCloud.png?fileID=2800000&amp;guid=9dcaaa37710db2d499ca9e9518212539&amp;type=3#MiniDialogCloud&quot;); left: 535px;">
+            <ui:Button text="Button" name="yes_answer" class="answer_yes_btn" style="background-position-x: left 0; left: 64px; top: 14px;"/>
+            <ui:Button text="Button" name="no_answer" class="answer_no_btn" style="align-self: flex-end; background-position-x: right 0; padding-bottom: -9px; padding-top: 14px; display: flex; opacity: 1; bottom: 26px; right: 31px;"/>
+        </ui:VisualElement>
+        <ui:VisualElement name="resources-area" style="flex-grow: 1; position: absolute; left: 0; bottom: 0; width: 265px; height: 538px; flex-direction: column-reverse; padding-left: 28px; padding-bottom: 13px; background-image: url(&quot;project://database/Assets/_Content/Textures/UI/GameResources.png?fileID=2800000&amp;guid=4a336cc54bf57aa49b3233c35c8c2fa3&amp;type=3#GameResources&quot;); margin-bottom: 0; margin-left: 0; padding-top: 18px; padding-right: 32px;">
+            <ui:VisualElement style="flex-grow: 1; padding-left: 85px; padding-top: 17px;">
+                <ui:Label text="0" name="carma-value" class="resource_value">
+                    <ui:VisualElement name="hint" picking-mode="Ignore" class="resource_hint resource_hint_hide" style="flex-grow: 1; position: absolute;">
+                        <ui:Label text="" class="message" style="font-size: 22px; color: rgb(205, 205, 205); -unity-font-definition: url(&quot;project://database/Assets/_Content/Fonts/Geologica-VariableFont_CRSV,SHRP,slnt,wght.ttf?fileID=12800000&amp;guid=d48211ce94de5de438f512fb2c860d1b&amp;type=3#Geologica-VariableFont_CRSV,SHRP,slnt,wght&quot;);">
+                            <Bindings>
+                                <UnityEngine.Localization.LocalizedString property="text" table="GUID:30902331897bbb7478dded8c586b27ab" entry="Id(2603985335738368)"/>
+                            </Bindings>
+                        </ui:Label>
+                    </ui:VisualElement>
+                    <ui:VisualElement name="flag" class="resource_flag" style="display: none;">
+                        <ui:Label text="-3" name="count" class="resource_flag_label"/>
+                    </ui:VisualElement>
+                </ui:Label>
+                <ui:Label text="0" name="city-value" class="resource_value">
+                    <ui:VisualElement name="hint" picking-mode="Ignore" class="resource_hint resource_hint_hide" style="flex-grow: 1; position: absolute;">
+                        <ui:Label text="" class="message" style="font-size: 22px; color: rgb(205, 205, 205); -unity-font-definition: url(&quot;project://database/Assets/_Content/Fonts/Geologica-VariableFont_CRSV,SHRP,slnt,wght.ttf?fileID=12800000&amp;guid=d48211ce94de5de438f512fb2c860d1b&amp;type=3#Geologica-VariableFont_CRSV,SHRP,slnt,wght&quot;);">
+                            <Bindings>
+                                <UnityEngine.Localization.LocalizedString property="text" table="GUID:30902331897bbb7478dded8c586b27ab" entry="Id(2604116067999744)"/>
+                            </Bindings>
+                        </ui:Label>
+                    </ui:VisualElement>
+                    <ui:VisualElement name="flag" class="resource_flag">
+                        <ui:Label text="-3" name="count" class="resource_flag_label"/>
+                    </ui:VisualElement>
+                </ui:Label>
+                <ui:Label text="0" name="army-value" class="resource_value">
+                    <ui:VisualElement name="hint" picking-mode="Ignore" class="resource_hint resource_hint_hide" style="flex-grow: 1; position: absolute;">
+                        <ui:Label text="" class="message" style="font-size: 22px; color: rgb(205, 205, 205); -unity-font-definition: url(&quot;project://database/Assets/_Content/Fonts/Geologica-VariableFont_CRSV,SHRP,slnt,wght.ttf?fileID=12800000&amp;guid=d48211ce94de5de438f512fb2c860d1b&amp;type=3#Geologica-VariableFont_CRSV,SHRP,slnt,wght&quot;);">
+                            <Bindings>
+                                <UnityEngine.Localization.LocalizedString property="text" table="GUID:30902331897bbb7478dded8c586b27ab" entry="Id(2604148406083584)"/>
+                            </Bindings>
+                        </ui:Label>
+                    </ui:VisualElement>
+                    <ui:VisualElement name="flag" class="resource_flag">
+                        <ui:Label text="-3" name="count" class="resource_flag_label"/>
+                    </ui:VisualElement>
+                </ui:Label>
+                <ui:Label text="0" name="people-value" class="resource_value">
+                    <ui:VisualElement name="hint" picking-mode="Ignore" class="resource_hint resource_hint_hide" style="flex-grow: 1; position: absolute;">
+                        <ui:Label text="" class="message" style="font-size: 22px; color: rgb(205, 205, 205); -unity-font-definition: url(&quot;project://database/Assets/_Content/Fonts/Geologica-VariableFont_CRSV,SHRP,slnt,wght.ttf?fileID=12800000&amp;guid=d48211ce94de5de438f512fb2c860d1b&amp;type=3#Geologica-VariableFont_CRSV,SHRP,slnt,wght&quot;);">
+                            <Bindings>
+                                <UnityEngine.Localization.LocalizedString property="text" table="GUID:30902331897bbb7478dded8c586b27ab" entry="Id(2604172439445504)"/>
+                            </Bindings>
+                        </ui:Label>
+                    </ui:VisualElement>
+                    <ui:VisualElement name="flag" class="resource_flag">
+                        <ui:Label text="-3" name="count" class="resource_flag_label"/>
+                    </ui:VisualElement>
+                </ui:Label>
+                <ui:Label text="0" name="gold-value" class="resource_value">
+                    <ui:VisualElement name="hint" picking-mode="Ignore" class="resource_hint resource_hint_hide" style="flex-grow: 1; position: absolute;">
+                        <ui:Label text="" class="message" style="font-size: 22px; color: rgb(205, 205, 205); -unity-font-definition: url(&quot;project://database/Assets/_Content/Fonts/Geologica-VariableFont_CRSV,SHRP,slnt,wght.ttf?fileID=12800000&amp;guid=d48211ce94de5de438f512fb2c860d1b&amp;type=3#Geologica-VariableFont_CRSV,SHRP,slnt,wght&quot;);">
+                            <Bindings>
+                                <UnityEngine.Localization.LocalizedString property="text" table="GUID:30902331897bbb7478dded8c586b27ab" entry="Id(2604210607611904)"/>
+                            </Bindings>
+                        </ui:Label>
+                    </ui:VisualElement>
+                    <ui:VisualElement name="flag" class="resource_flag">
+                        <ui:Label text="-3" name="count" class="resource_flag_label"/>
+                    </ui:VisualElement>
+                </ui:Label>
+                <ui:Label text="0" name="mood-value" class="resource_value">
+                    <ui:VisualElement name="hint" picking-mode="Ignore" class="resource_hint resource_hint_hide" style="flex-grow: 1; position: absolute;">
+                        <ui:Label text="" class="message" style="font-size: 22px; color: rgb(205, 205, 205); -unity-font-definition: url(&quot;project://database/Assets/_Content/Fonts/Geologica-VariableFont_CRSV,SHRP,slnt,wght.ttf?fileID=12800000&amp;guid=d48211ce94de5de438f512fb2c860d1b&amp;type=3#Geologica-VariableFont_CRSV,SHRP,slnt,wght&quot;);">
+                            <Bindings>
+                                <UnityEngine.Localization.LocalizedString property="text" table="GUID:30902331897bbb7478dded8c586b27ab" entry="Id(2604257873223680)"/>
+                            </Bindings>
+                        </ui:Label>
+                    </ui:VisualElement>
+                    <ui:VisualElement name="flag" class="resource_flag">
+                        <ui:Label text="-3" name="count" class="resource_flag_label"/>
+                    </ui:VisualElement>
+                </ui:Label>
+            </ui:VisualElement>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

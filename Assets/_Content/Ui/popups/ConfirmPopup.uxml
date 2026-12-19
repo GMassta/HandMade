@@ -1,0 +1,28 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" editor-extension-mode="False">
+    <Style src="project://database/Assets/_Content/Ui/styles/GameStyle.uss?fileID=7433441132597879392&amp;guid=7bf7af756dbdd8d4db903bb6c0abd9b7&amp;type=3#GameStyle"/>
+    <ui:VisualElement style="flex-grow: 1; align-self: stretch; justify-content: center; align-items: center;">
+        <ui:VisualElement name="panel" class="panel popup_day_end dialog_panel">
+            <ui:VisualElement name="header" class="panel_header">
+                <ui:Label text="Caption" name="title-label" class="title_label"/>
+            </ui:VisualElement>
+            <ui:VisualElement name="content" class="panel_content" style="align-self: center;">
+                <ui:VisualElement style="flex-grow: 1; padding-left: 20px; padding-top: 20px; padding-right: 20px; padding-bottom: 20px; width: 685px;">
+                    <ui:Label text="sdfg gs gsfd gs fg sdf" name="message-label" class="message" style="flex-grow: 1; -unity-text-align: middle-center; -unity-font-definition: url(&quot;project://database/Assets/_Content/Fonts/Geologica-VariableFont_CRSV,SHRP,slnt,wght.ttf?fileID=12800000&amp;guid=d48211ce94de5de438f512fb2c860d1b&amp;type=3#Geologica-VariableFont_CRSV,SHRP,slnt,wght&quot;); -unity-font-style: normal;"/>
+                </ui:VisualElement>
+                <ui:VisualElement name="buttons" style="height: 108px; align-items: center; justify-content: space-between; align-self: center; flex-direction: row; width: 626px; margin-bottom: -11px;">
+                    <ui:Button text="Cancel" name="cancel-button" class="button">
+                        <Bindings>
+                            <UnityEngine.Localization.LocalizedString property="text" table="GUID:30902331897bbb7478dded8c586b27ab" entry="Id(16276533613158400)"/>
+                        </Bindings>
+                    </ui:Button>
+                    <ui:Button text="Confirm" name="confirm-button" class="button">
+                        <Bindings>
+                            <UnityEngine.Localization.LocalizedString property="text" table="GUID:30902331897bbb7478dded8c586b27ab" entry="Id(16276639678717952)"/>
+                        </Bindings>
+                    </ui:Button>
+                </ui:VisualElement>
+            </ui:VisualElement>
+            <ui:VisualElement name="floor" class="panel_floor"/>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

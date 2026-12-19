@@ -1,0 +1,7 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" editor-extension-mode="False">
+    <Style src="project://database/Assets/_Content/Ui/styles/GameStyle.uss?fileID=7433441132597879392&amp;guid=7bf7af756dbdd8d4db903bb6c0abd9b7&amp;type=3#GameStyle"/>
+    <ui:VisualElement name="ResourceValue" style="align-items: center; flex-direction: row; width: 190px; flex-wrap: nowrap;">
+        <ui:VisualElement name="resource_icon" style="width: 65px; height: 65px; -unity-background-scale-mode: scale-to-fit;"/>
+        <ui:Label text="0" name="resource_value" class="message" style="margin-left: 37px; -unity-text-align: middle-right; flex-shrink: 1; flex-grow: 1; color: rgb(61, 61, 61);"/>
+    </ui:VisualElement>
+</ui:UXML>

@@ -1,0 +1,411 @@
+:root {
+}
+
+.button {
+    width: 290px;
+    height: 81px;
+    background-image: url("project://database/Assets/_Content/Textures/UI/GameBtn.png?fileID=2800000&guid=854900167420ea646975f36194fdaaad&type=3#GameBtn");
+    color: rgb(255, 255, 255);
+    -unity-font-style: bold;
+    font-size: 45px;
+    -unity-text-align: middle-center;
+    margin-bottom: 20px;
+    border-top-left-radius: 11px;
+    border-top-right-radius: 11px;
+    border-bottom-right-radius: 11px;
+    border-bottom-left-radius: 11px;
+    border-left-color: rgb(0, 0, 0);
+    border-right-color: rgb(0, 0, 0);
+    border-top-color: rgb(0, 0, 0);
+    border-bottom-color: rgb(0, 0, 0);
+    border-top-width: 4px;
+    border-right-width: 4px;
+    border-bottom-width: 4px;
+    border-left-width: 4px;
+    -unity-font-definition: url("project://database/Assets/_Content/Fonts/GMASSTA.OTF?fileID=12800000&guid=29952aa99d47d394c9a53a907bb60d05&type=3#GMASSTA");
+    -unity-text-auto-size: best-fit 25px 45px;
+    -unity-text-generator: advanced;
+}
+
+.message {
+    font-size: 38px;
+    -unity-text-align: middle-left;
+    white-space: normal;
+    text-overflow: clip;
+    -unity-font-definition: url("project://database/Assets/_Content/Fonts/GMASSTA.OTF?fileID=12800000&guid=29952aa99d47d394c9a53a907bb60d05&type=3#GMASSTA");
+}
+
+.dialog_hide {
+    transition-duration: 0.2s;
+    scale: 0 0 0;
+}
+
+.dialog_show {
+    transition-duration: 0.5s;
+    scale: 1 1 0;
+}
+
+.panel {
+    padding-bottom: 0;
+    padding-left: 0;
+    padding-top: 0;
+    padding-right: 0;
+    border-top-left-radius: 18px;
+    border-top-right-radius: 18px;
+    border-bottom-right-radius: 18px;
+    border-bottom-left-radius: 18px;
+}
+
+.panel_header {
+    height: 158px;
+    border-top-left-radius: 18px;
+    border-top-right-radius: 18px;
+    align-items: center;
+    align-self: stretch;
+    justify-content: flex-end;
+}
+
+.panel_content {
+    align-items: center;
+    flex-grow: 1;
+    align-self: center;
+}
+
+.panel_floor {
+    height: 50px;
+    border-bottom-left-radius: 18px;
+    border-bottom-right-radius: 18px;
+}
+
+.resource_value {
+    font-size: 38px;
+    -unity-font-style: normal;
+    color: rgb(55, 55, 55);
+    padding-top: 0;
+    padding-bottom: 0;
+    height: 73px;
+    -unity-text-align: middle-center;
+    align-items: center;
+    flex-direction: row;
+    -unity-font-definition: url("project://database/Assets/_Content/Fonts/GMASSTA.OTF?fileID=12800000&guid=29952aa99d47d394c9a53a907bb60d05&type=3#GMASSTA");
+}
+
+.resource_flag {
+    position: absolute;
+    left: 133px;
+    width: 97px;
+    height: 58px;
+    background-image: url("project://database/Assets/_Content/Textures/UI/ResourcesFlag.png?fileID=2800000&guid=aa444d46aaa0e2a4f8c759821cff989a&type=3#ResourcesFlag");
+    display: none;
+}
+
+.resource_flag_label {
+    font-size: 22px;
+    -unity-text-align: middle-right;
+    height: 45px;
+    padding-left: 10px;
+    padding-right: 10px;
+    -unity-text-generator: advanced;
+    -unity-text-auto-size: best-fit 10px 100px;
+}
+
+.flag_negative {
+    -unity-background-image-tint-color: rgb(255, 171, 138);
+}
+
+.flag_positive {
+    -unity-background-image-tint-color: rgb(145, 255, 138);
+}
+
+.popup_day_end {
+    background-image: url("project://database/Assets/_Content/Textures/UI/PopupWindow.png?fileID=2800000&guid=b1a05672e4609b548a22342319351a98&type=3#PopupWindow");
+    width: 681px;
+    height: 590px;
+}
+
+.popup_button {
+    background-image: url("project://database/Assets/_Content/Textures/UI/GameBtn.png?fileID=2800000&guid=854900167420ea646975f36194fdaaad&type=3#GameBtn");
+    width: 290px;
+    height: 81px;
+    border-top-left-radius: 0;
+    border-top-right-radius: 0;
+    border-bottom-right-radius: 0;
+    border-bottom-left-radius: 0;
+    border-top-width: 0;
+    border-right-width: 0;
+    border-bottom-width: 0;
+    border-left-width: 0;
+    background-color: rgba(0, 0, 0, 0);
+    font-size: 37px;
+    white-space: normal;
+    text-overflow: clip;
+    -unity-text-auto-size: best-fit 10px 40px;
+    -unity-text-generator: advanced;
+}
+
+.resource_hint {
+    background-color: rgb(65, 89, 89);
+    border-left-width: 20px;
+    border-right-width: 20px;
+    border-top-width: 10px;
+    border-bottom-width: 10px;
+    border-top-left-radius: 14px;
+    border-top-right-radius: 14px;
+    border-bottom-right-radius: 14px;
+    border-bottom-left-radius: 14px;
+}
+
+.resource_hint_hide {
+    transition-duration: 0.3s;
+    transform-origin: left;
+    translate: 0 0;
+    scale: 0 1;
+}
+
+.resource_hint_show {
+    transition-duration: 0.3s;
+    transform-origin: left;
+    translate: 16px 0;
+    scale: 1 1;
+}
+
+.day_left_hide {
+    translate: -483px 0;
+    opacity: 0;
+}
+
+.day_left_show {
+    transition-duration: 0.5s;
+    opacity: 1;
+    translate: 0 0;
+}
+
+.button:hover {
+    scale: 1.1 1.1;
+}
+
+.menu_btn {
+    width: 131px;
+    height: 130px;
+    background-image: url("project://database/Assets/_Content/Textures/UI/menuButton.png?fileID=2800000&guid=2bd460fc01ba72145a11027290c04a51&type=3#menuButton");
+    background-color: rgba(188, 188, 188, 0);
+    border-top-width: 0;
+    border-right-width: 0;
+    border-bottom-width: 0;
+    border-left-width: 0;
+}
+
+.menu_btn:hover {
+    scale: 1.1 1.1;
+}
+
+.answer_yes_btn {
+    font-size: 0;
+    border-top-width: 0;
+    border-right-width: 0;
+    border-bottom-width: 0;
+    border-left-width: 0;
+    width: 80px;
+    -unity-background-scale-mode: scale-to-fit;
+    height: 80px;
+    position: absolute;
+    background-image: url("project://database/Assets/_Content/Textures/UI/IconPositive.png?fileID=2800000&guid=ec943ca46382a4e41add3b18b2bf1d2a&type=3#IconPositive");
+    background-color: rgba(0, 0, 0, 0);
+}
+
+.answer_no_btn {
+    font-size: 0;
+    background-color: rgba(0, 0, 0, 0);
+    border-top-width: 0;
+    border-right-width: 0;
+    border-bottom-width: 0;
+    border-left-width: 0;
+    width: 80px;
+    -unity-background-scale-mode: scale-to-fit;
+    height: 80px;
+    position: absolute;
+    background-image: url("project://database/Assets/_Content/Textures/UI/IconNegative.png?fileID=2800000&guid=804263343485ad0469f6654e0c35e3a5&type=3#IconNegative");
+}
+
+.answer_btn_hide {
+    transition-duration: 0.3s;
+    scale: 0 0;
+    display: none;
+}
+
+.answer_btn_yes_select {
+    transition-duration: 0.3s;
+    scale: 1.5 1.5;
+    translate: 31px 44px;
+    rotate: 28deg;
+}
+
+.answer_btn_no_select {
+    transition-duration: 0.3s;
+    scale: 1.5 1.5;
+    translate: -36px -40px;
+    rotate: 29deg;
+}
+
+.answer_yes_btn:hover {
+    background-image: url("project://database/Assets/_Content/Textures/UI/IconPositiveHover.png?fileID=2800000&guid=654bc043fa9e9d24db008338b799fafc&type=3#IconPositiveHover");
+    transition-duration: 0.4s;
+    width: 100px;
+    height: 100px;
+    translate: -6px -10px;
+}
+
+.answer_no_btn:hover {
+    font-size: 0;
+    border-top-width: 0;
+    border-right-width: 0;
+    border-bottom-width: 0;
+    border-left-width: 0;
+    width: 100px;
+    -unity-background-scale-mode: scale-to-fit;
+    height: 100px;
+    position: absolute;
+    background-image: url("project://database/Assets/_Content/Textures/UI/IconNegativeHover.png?fileID=2800000&guid=4ebca75b4a365b549985043ef4f461fd&type=3#IconNegativeHover");
+    transition-duration: 0.4s;
+    translate: 5px 10px;
+}
+
+.settings_panel {
+    background-image: url("project://database/Assets/_Content/Textures/UI/Panels/SettingsPanel.png?fileID=2800000&guid=f73d0f33f0c30444dbfd48980f6371a8&type=3#SettingsPanel");
+    width: 899px;
+    height: 581px;
+}
+
+.title_label {
+    color: rgb(106, 59, 115);
+    font-size: 76px;
+    -unity-font-style: normal;
+    -unity-font-definition: url("project://database/Assets/_Content/Fonts/GMASSTA.OTF?fileID=12800000&guid=29952aa99d47d394c9a53a907bb60d05&type=3#GMASSTA");
+    -unity-text-align: lower-center;
+    height: 100px;
+    padding-bottom: 14px;
+}
+
+#sfx_volume Label {
+    background-image: url("project://database/Assets/_Content/Textures/UI/Settings/sound_icon.png?fileID=2800000&guid=50a7aa0359482f84eab6c57905231090&type=3#sound_icon");
+    -unity-background-scale-mode: scale-to-fit;
+    background-position-y: center;
+    background-position-x: left 0;
+    height: 60px;
+    width: 62px;
+    font-size: 0;
+}
+
+#music_volume Label {
+    background-image: url("project://database/Assets/_Content/Textures/UI/Settings/music_icon.png?fileID=2800000&guid=8f29b669b0b03de43a8e7908b69ddba1&type=3#music_icon");
+    -unity-background-scale-mode: scale-to-fit;
+    background-position-x: left 0;
+    height: 40px;
+    font-size: 0;
+}
+
+#unity-drag-container {
+    background-image: url("project://database/Assets/_Content/Textures/UI/Settings/slider_bar.png?fileID=2800000&guid=910e650624d1e5148b700dcf8af65239&type=3#slider_bar");
+    -unity-background-scale-mode: scale-to-fit;
+    margin-left: -70px;
+}
+
+#unity-tracker {
+    background-color: rgba(0, 0, 0, 0);
+    border-top-width: 0;
+    border-right-width: 0;
+    border-bottom-width: 0;
+    border-left-width: 0;
+}
+
+#unity-dragger {
+    background-image: url("project://database/Assets/_Content/Textures/UI/Settings/slider.png?fileID=2800000&guid=a060e26ec21d7a9448672f6da0ef58f8&type=3#slider");
+    -unity-background-scale-mode: scale-to-fit;
+    width: 65px;
+    height: 82px;
+    top: 0;
+    background-color: rgba(0, 0, 0, 0);
+    border-top-width: 0;
+    border-right-width: 0;
+    border-bottom-width: 0;
+    border-left-width: 0;
+}
+
+.unity-popup-field__input {
+    background-image: url("project://database/Assets/_Content/Textures/UI/Settings/Dropbox.png?fileID=2800000&guid=47431bc455e32b342963a891e3c10390&type=3#Dropbox");
+    -unity-background-scale-mode: stretch-to-fill;
+    height: 88px;
+    border-top-width: 0;
+    border-right-width: 0;
+    border-bottom-width: 0;
+    border-left-width: 0;
+}
+
+.unity-base-popup-field__arrow {
+    background-image: url("project://database/Assets/_Content/Textures/UI/Settings/dropbox_button.png?fileID=2800000&guid=446474c20d6175b40ad94982719c2f36&type=3#dropbox_button");
+    width: 88px;
+    background-color: rgba(0, 0, 0, 0);
+    -unity-background-image-tint-color: rgb(255, 255, 255);
+    -unity-background-scale-mode: scale-to-fit;
+    height: 88px;
+    margin-right: -15px;
+}
+
+.unity-base-popup-field__text {
+    color: rgb(89, 66, 25);
+    -unity-font-definition: url("project://database/Assets/_Content/Fonts/GMASSTA.OTF?fileID=12800000&guid=29952aa99d47d394c9a53a907bb60d05&type=3#GMASSTA");
+    font-size: 35px;
+    margin-left: 30px;
+}
+
+.dialog_panel {
+    background-image: url("project://database/Assets/_Content/Textures/UI/Panels/dialogUi.png?fileID=2800000&guid=6830106c12d0a004d83b15a4fdb515bf&type=3#dialogUi");
+    width: 977px;
+    height: 476px;
+}
+
+.pause_panel {
+    background-image: url("project://database/Assets/_Content/Textures/UI/Panels/pauseUi.png?fileID=2800000&guid=ee43fbdbaea3cc64db071d040a28fe58&type=3#pauseUi");
+    width: 768px;
+    height: 577px;
+}
+
+.game-res_mood {
+    background-image: url("project://database/Assets/_Content/Textures/UI/Icons/mood.png?fileID=2800000&guid=e976a4cc3cd056549affa4a2478984bb&type=3#mood");
+}
+
+.game-res_people {
+    background-image: url("project://database/Assets/_Content/Textures/UI/Icons/people.png?fileID=2800000&guid=5a6c61ad493db4e48b2265f5eecef2ae&type=3#people");
+}
+
+.game-res_army {
+    background-image: url("project://database/Assets/_Content/Textures/UI/Icons/war.png?fileID=2800000&guid=ce3b8d85a56f2a54ba5fd7efea19d35a&type=3#war");
+}
+
+.game-res_coins {
+    background-image: url("project://database/Assets/_Content/Textures/UI/Icons/coin.png?fileID=2800000&guid=76f18f4856ba11b43bdbf3c8fe5eff20&type=3#coin");
+}
+
+.game-res_carma {
+    background-image: url("project://database/Assets/_Content/Textures/UI/Icons/karma.png?fileID=2800000&guid=24a8e7a0586f30b4482b99e6feb33874&type=3#karma");
+}
+
+.game-res_city {
+    background-image: url("project://database/Assets/_Content/Textures/UI/Icons/castle.png?fileID=2800000&guid=da1c02eaf611207429620d32648bb9a8&type=3#castle");
+}
+
+.tv_panel {
+    background-image: url("project://database/Assets/_Content/Textures/UI/tv_screen.png?fileID=2800000&guid=c237416e3c63c3043bc939215b5d70b3&type=3#tv_screen");
+    width: 665px;
+    height: 585px;
+}
+
+.statistic_label {
+    -unity-font-definition: url("project://database/Assets/_Content/Fonts/GMASSTA.OTF?fileID=12800000&guid=29952aa99d47d394c9a53a907bb60d05&type=3#GMASSTA");
+    color: rgb(255, 255, 255);
+    font-size: 57px;
+}
+
+.statistic_box {
+    padding-top: 20px;
+}

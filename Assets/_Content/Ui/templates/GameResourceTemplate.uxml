@@ -1,0 +1,6 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" editor-extension-mode="False">
+    <ui:VisualElement style="flex-grow: 0; flex-direction: row; align-self: auto; align-items: center;">
+        <ui:Image name="game-resource-icon" scale-mode="ScaleToFit" style="width: 60px; height: 60px;"/>
+        <ui:Label text="0" name="game-resource-value" class="message" style="font-size: 50px; -unity-font-style: bold;"/>
+    </ui:VisualElement>
+</ui:UXML>

@@ -1,0 +1,28 @@
+:root {
+}
+
+.button {
+    width: 290px;
+    height: 81px;
+    background-image: url("project://database/Assets/_Content/Textures/UI/GameBtn.png?fileID=2800000&guid=854900167420ea646975f36194fdaaad&type=3#GameBtn");
+    color: rgb(255, 255, 255);
+    -unity-font-style: bold;
+    font-size: 45px;
+    -unity-text-align: middle-center;
+    border-top-left-radius: 11px;
+    border-top-right-radius: 11px;
+    border-bottom-right-radius: 11px;
+    border-bottom-left-radius: 11px;
+    border-left-color: rgb(0, 0, 0);
+    border-right-color: rgb(0, 0, 0);
+    border-top-color: rgb(0, 0, 0);
+    border-bottom-color: rgb(0, 0, 0);
+    border-top-width: 4px;
+    border-right-width: 4px;
+    border-bottom-width: 4px;
+    border-left-width: 4px;
+    -unity-font-definition: url("project://database/Assets/_Content/Fonts/GMASSTA.OTF?fileID=12800000&guid=29952aa99d47d394c9a53a907bb60d05&type=3#GMASSTA");
+    -unity-text-auto-size: best-fit 25px 45px;
+    -unity-text-generator: advanced;
+    margin-bottom: 18px;
+}

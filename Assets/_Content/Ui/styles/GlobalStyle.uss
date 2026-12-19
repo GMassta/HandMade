@@ -1,0 +1,31 @@
+:root {
+}
+
+.unity-base-dropdown__container-outer {
+    font-size: 32px;
+    border-top-width: 0;
+    border-right-width: 0;
+    border-bottom-width: 0;
+    border-left-width: 0;
+}
+
+.unity-base-dropdown {
+    -unity-font-definition: url("project://database/Assets/_Content/Fonts/GMASSTA.OTF?fileID=12800000&guid=29952aa99d47d394c9a53a907bb60d05&type=3#GMASSTA");
+    color: rgb(226, 195, 167);
+}
+
+.unity-base-dropdown__checkmark {
+    background-image: url("project://database/Assets/Plugins/Demigiant/DOTween/Editor/Imgs/DOTweenMiniIcon.png?fileID=2800000&guid=61521df2e071645488ba3d05e49289ae&type=3#DOTweenMiniIcon");
+    -unity-background-image-tint-color: rgb(255, 255, 255);
+    background-color: rgba(0, 0, 0, 0);
+    height: 50px;
+    -unity-background-scale-mode: scale-to-fit;
+}
+
+.unity-base-dropdown__container-inner {
+    background-color: rgb(99, 83, 69);
+    border-top-left-radius: 25px;
+    border-top-right-radius: 25px;
+    border-bottom-right-radius: 25px;
+    border-bottom-left-radius: 25px;
+}

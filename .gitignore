@@ -112,3 +112,5 @@ fmod_editor.log
 
 .utmp
 SceneDependencyCache
+Assets/.qwen
+AiRules.txt

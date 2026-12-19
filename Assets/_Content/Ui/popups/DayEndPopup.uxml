@@ -1,0 +1,24 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" editor-extension-mode="False">
+    <Style src="project://database/Assets/_Content/Ui/styles/GameStyle.uss?fileID=7433441132597879392&amp;guid=7bf7af756dbdd8d4db903bb6c0abd9b7&amp;type=3#GameStyle"/>
+    <ui:VisualElement style="flex-grow: 1; background-color: rgba(0, 0, 0, 0.54); align-items: center; align-self: stretch; justify-content: center;">
+        <ui:VisualElement name="panel" class="panel popup_day_end settings_panel">
+            <ui:VisualElement name="header" class="panel_header">
+                <ui:Label text="Caption" name="title-label" class="title_label"/>
+            </ui:VisualElement>
+            <ui:VisualElement name="content" class="panel_content" style="width: 583px;">
+                <ui:VisualElement style="flex-grow: 1; padding-left: 20px; padding-top: 20px; padding-right: 20px; padding-bottom: 20px; align-items: center;">
+                    <ui:Label text=" алфщзалвфзщ ав щазы фащзф азщф ыазщф ыаз ыазф ащ ла афз алфз азфыва ылва" name="message-label" class="message" style="-unity-text-align: upper-center; -unity-font-definition: url(&quot;project://database/Library/unity%20default%20resources?fileID=10102&amp;guid=0000000000000000e000000000000000&amp;type=0#LegacyRuntime&quot;); font-size: 30px; flex-grow: 1;"/>
+                </ui:VisualElement>
+                <ui:VisualElement name="resources_area" style="flex-grow: 1; padding-left: 0; padding-top: 20px; padding-right: 0; padding-bottom: 20px; align-items: center; flex-direction: row; justify-content: space-around; align-content: auto; align-self: auto; width: 565px; flex-wrap: wrap;"/>
+                <ui:VisualElement name="buttons" style="height: 108px; align-items: center; justify-content: center; align-self: stretch;">
+                    <ui:Button text="Continue" name="exit-button" class="button popup_button" style="margin-bottom: 2px;">
+                        <Bindings>
+                            <UnityEngine.Localization.LocalizedString property="text" table="GUID:30902331897bbb7478dded8c586b27ab" entry="Id(1830731719700480)"/>
+                        </Bindings>
+                    </ui:Button>
+                </ui:VisualElement>
+            </ui:VisualElement>
+            <ui:VisualElement name="floor" class="panel_floor"/>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>
