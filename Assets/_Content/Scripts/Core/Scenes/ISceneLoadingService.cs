@@ -1,3 +1,4 @@
+using System;
 using System.Threading;
 using Cysharp.Threading.Tasks;
 using VContainer.Unity;
@@ -9,6 +10,6 @@ namespace Core.Scenes
         string CurrentSceneId { get; }
         SceneDefinition CurrentDefinition { get; }
         LifetimeScope CurrentSceneScope { get; }
-        UniTask LoadSceneAsync(string sceneId, CancellationToken ct = default);
+        UniTask LoadSceneAsync(string sceneId, IProgress<float> progress = null, CancellationToken ct = default);
     }
 }

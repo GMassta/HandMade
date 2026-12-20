@@ -1,0 +1,101 @@
+.loading-root {
+    --nfs-void: #07040F;
+    --nfs-track: rgba(6, 4, 14, 0.78);
+    --nfs-magenta-deep: #C2005E;
+    --nfs-magenta: #FF1E6F;
+    --nfs-magenta-hot: #FF5C9E;
+    --nfs-tip: #FFE3EF;
+    position: absolute;
+    left: 0;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    flex-grow: 1;
+    overflow: hidden;
+    background-color: var(--nfs-void);
+}
+
+.loading__background {
+    position: absolute;
+    left: 0;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    background-color: var(--nfs-void);
+    -unity-background-scale-mode: scale-and-crop;
+}
+
+.loading__strip {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    height: 120px;
+    padding-left: 3.4%;
+    padding-right: 3.4%;
+    padding-bottom: 44px;
+    justify-content: flex-end;
+}
+
+.loading__glow {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    height: 120px;
+    background-image: linear-gradient(0deg, rgba(255, 30, 111, 0.22), rgba(123, 43, 255, 0.10) 46%, rgba(0, 229, 255, 0));
+}
+
+.loading__bar {
+    width: 100%;
+    height: 8px;
+    min-height: 8px;
+    max-height: 8px;
+    margin: 0;
+    padding: 0;
+    border-width: 0;
+    background-color: rgba(0, 0, 0, 0);
+}
+
+.loading__bar .unity-progress-bar__container {
+    flex-grow: 1;
+    height: 100%;
+    min-height: 0;
+    margin: 0;
+    padding: 0;
+}
+
+.loading__bar .unity-progress-bar__background {
+    height: 100%;
+    min-height: 0;
+    margin: 0;
+    padding: 0;
+    border-width: 0;
+    border-radius: 0;
+    overflow: hidden;
+    background-color: var(--nfs-track);
+}
+
+.loading__bar .unity-progress-bar__progress {
+    position: absolute;
+    left: 0;
+    top: 0;
+    bottom: 0;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    border-radius: 0;
+    border-width: 0;
+    border-right-width: 2px;
+    border-right-color: var(--nfs-tip);
+    background-color: var(--nfs-magenta);
+    background-image: linear-gradient(90deg, #C2005E, #FF1E6F 58%, #FF5C9E);
+}
+
+.loading__bar .unity-progress-bar__text {
+    display: none;
+}
+
+.loading__status {
+    display: none;
+}

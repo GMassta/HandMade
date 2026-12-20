@@ -2,6 +2,7 @@ using System;
 using System.Threading;
 using Cysharp.Threading.Tasks;
 using MessagePipe;
+using UnityEngine;
 using UnityEngine.AddressableAssets;
 using UnityEngine.ResourceManagement.ResourceProviders;
 using UnityEngine.SceneManagement;
@@ -13,7 +14,6 @@ namespace Core.Scenes
     {
         private readonly SceneCatalog _catalog;
         private readonly LifetimeScope _rootScope;
-        private readonly IPublisher<SceneLoadProgress> _progressPublisher;
         private readonly IPublisher<SceneLoadCompleted> _completedPublisher;
 
         private SceneInstance _currentSceneInstance;
@@ -30,11 +30,10 @@ namespace Core.Scenes
         {
             _catalog = catalog;
             _rootScope = rootScope;
-            _progressPublisher = progressPublisher;
             _completedPublisher = completedPublisher;
         }
 
-        public async UniTask LoadSceneAsync(string sceneId, CancellationToken ct = default)
+        public async UniTask LoadSceneAsync(string sceneId, IProgress<float> progress = null, CancellationToken ct = default)
         {
             var definition = _catalog.GetById(sceneId);
 
@@ -44,17 +43,18 @@ namespace Core.Scenes
             using (LifetimeScope.EnqueueParent(_rootScope))
             {
                 var handle = definition.SceneReference.LoadSceneAsync(LoadSceneMode.Additive);
-                var progress = Progress.Create<float>(value =>
-                    _progressPublisher.Publish(new SceneLoadProgress(Math.Clamp(value, 0f, 0.9f))));
+                var reporter = Progress.Create<float>(value => progress?.Report(Mathf.Clamp01(value)));
 
-                _currentSceneInstance = await handle.ToUniTask(progress, PlayerLoopTiming.Update, ct);
+                _currentSceneInstance = await handle.ToUniTask(reporter, PlayerLoopTiming.Update, ct);
             }
 
             CurrentDefinition = definition;
             CurrentSceneScope = LifetimeScope.Find<SceneLifetimeScope>(_currentSceneInstance.Scene);
             CurrentSceneId = sceneId;
 
-            _progressPublisher.Publish(new SceneLoadProgress(1f));
+            await UniTask.NextFrame(PlayerLoopTiming.Update, ct);
+
+            progress?.Report(1f);
             _completedPublisher.Publish(new SceneLoadCompleted(sceneId));
         }
 

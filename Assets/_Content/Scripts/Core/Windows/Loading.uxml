@@ -1,7 +1,11 @@
-<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" editor-extension-mode="False">
-    <ui:VisualElement style="flex-grow: 1; background-color: rgb(25, 25, 25); align-items: center; justify-content: center;">
-        <ui:Label text="LOADING" style="color: rgb(255, 255, 255); -unity-font-style: bold; font-size: 32px; margin-bottom: 24px;"/>
-        <ui:ProgressBar name="progress-bar" style="width: 480px;"/>
-        <ui:Label name="status-label" text="Загрузка..." style="color: rgb(200, 200, 200); margin-top: 12px;"/>
+<ui:UXML xmlns:ui="UnityEngine.UIElements" editor-extension-mode="False">
+    <Style src="project://database/Assets/_Content/Scripts/Core/Windows/Loading.uss?fileID=7433441132597879392&amp;guid=ed9658ead4d85fd4f8c6af4d21b793e3&amp;type=3#Loading"/>
+    <ui:VisualElement name="loading-root" picking-mode="Ignore" class="loading-root">
+        <ui:VisualElement name="background" picking-mode="Ignore" class="loading__background" style="background-image: url(&quot;project://database/Assets/Plugins/Sirenix/Odin%20Inspector/Assets/Editor/SdfIconAtlas.png?fileID=2800000&amp;guid=2a0112a98875dfd488b5d10bdb8a4903&amp;type=3#SdfIconAtlas&quot;);"/>
+        <ui:VisualElement name="progress-strip" picking-mode="Ignore" class="loading__strip">
+            <ui:VisualElement name="progress-glow" picking-mode="Ignore" class="loading__glow" style="background-image: url(&quot;project://database/Assets/UI%20Toolkit/UnityThemes/UnityDefaultRuntimeTheme.tss?fileID=-3753015318093942961&amp;guid=ed9dcbd37d1123348b0ea92fb9a4cbb3&amp;type=3#checkmark&quot;);"/>
+            <ui:ProgressBar name="progress-bar" low-value="0" high-value="100" value="0" title="" picking-mode="Ignore" class="loading__bar"/>
+            <ui:Label name="status-label" picking-mode="Ignore" class="loading__status"/>
+        </ui:VisualElement>
     </ui:VisualElement>
 </ui:UXML>

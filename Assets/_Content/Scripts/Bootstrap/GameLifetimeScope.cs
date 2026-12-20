@@ -1,5 +1,6 @@
 using System;
 using _Content.Scripts.Bootstrap;
+using Core._Content.Scripts.Core.Loading;
 using Core.Bootstrap;
 using Core.ResourcesService;
 using Core.Scenes;
@@ -30,6 +31,8 @@ public class GameLifetimeScope : LifetimeScope
         builder.Register<WindowFactory>(Lifetime.Singleton).As<IWindowFactory>();
         builder.Register<UiService>(Lifetime.Singleton).As<IUIService>();
         builder.Register<SceneLoadingService>(Lifetime.Singleton).As<ISceneLoadingService>();
+        builder.Register<LoadingProgress>(Lifetime.Singleton).As<ILoadingProgress>();
+        builder.Register<SceneInitialization>(Lifetime.Singleton).As<ISceneInitialization>();
         builder.Register<TransitionArgs>(Lifetime.Singleton).As<ITransitionArgs>();
         builder.Register<SceneTransitionService>(Lifetime.Singleton).As<ISceneTransitionService>();
 

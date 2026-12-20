@@ -16,6 +16,9 @@ namespace Core.Ui
         private Dictionary<UILayer, VisualElement> BuildLayers()
         {
             var root = uiDocument.rootVisualElement;
+            root.style.width = Length.Percent(100);
+            root.style.height = Length.Percent(100);
+            root.style.flexGrow = 1;
 
             return new Dictionary<UILayer, VisualElement>
             {
