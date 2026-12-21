@@ -1,0 +1,23 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" editor-extension-mode="False">
+    <Style src="../styles/GameWindow.uss"/>
+    <ui:VisualElement name="end-game" class="end-game">
+        <ui:VisualElement name="glow" picking-mode="Ignore" class="end-game__glow"/>
+        <ui:VisualElement name="haze" picking-mode="Ignore" class="end-game__haze"/>
+        <ui:VisualElement name="frame" picking-mode="Ignore" class="end-game__frame">
+            <ui:VisualElement picking-mode="Ignore" class="end-game__stitch end-game__stitch--top"/>
+            <ui:VisualElement picking-mode="Ignore" class="end-game__stitch end-game__stitch--bottom"/>
+            <ui:VisualElement picking-mode="Ignore" class="end-game__stitch end-game__stitch--left"/>
+            <ui:VisualElement picking-mode="Ignore" class="end-game__stitch end-game__stitch--right"/>
+            <ui:VisualElement picking-mode="Ignore" class="end-game__corner end-game__corner--tl"/>
+            <ui:VisualElement picking-mode="Ignore" class="end-game__corner end-game__corner--tr"/>
+            <ui:VisualElement picking-mode="Ignore" class="end-game__corner end-game__corner--bl"/>
+            <ui:VisualElement picking-mode="Ignore" class="end-game__corner end-game__corner--br"/>
+        </ui:VisualElement>
+        <ui:VisualElement name="content" class="end-game__content">
+            <ui:Label name="title" text="Игра окончена" picking-mode="Ignore" class="end-game__title"/>
+            <ui:VisualElement picking-mode="Ignore" class="end-game__divider"/>
+            <ui:Label name="message" text="Спасибо, что провели эти дни с нами. Каждый ваш выбор остался в истории этого мира — возвращайтесь, когда захочется рассказать новую." picking-mode="Ignore" class="end-game__message"/>
+            <ui:Button name="btn-exit" text="Выход" class="end-game__button"/>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

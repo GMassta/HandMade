@@ -25,6 +25,8 @@ namespace Core.Ui
 
     public interface IUIService
     {
+        IPopupPresenter TopPopup { get; }
+        
         UniTask<IPresenter> ShowMainAsync(
             string windowId, IObjectResolver resolver = null, CancellationToken ct = default);
         UniTask CloseMainAsync(IPresenter presenter, CancellationToken ct = default);

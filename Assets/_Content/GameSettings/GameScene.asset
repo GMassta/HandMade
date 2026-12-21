@@ -20,5 +20,5 @@ MonoBehaviour:
     m_SubObjectType: 
     m_SubObjectGUID: 
     m_EditorAssetChanged: 1
-  HasMainUi: 0
-  MainWindowId: 
+  HasMainUi: 1
+  MainWindowId: GameWindow

@@ -1,0 +1,4 @@
+<UXML xmlns:ui="UnityEngine.UIElements" editor-extension-mode="False">
+    <Style src="../styles/GameWindow.uss"/>
+    <ui:VisualElement name="game-window" class="game-window" picking-mode="Ignore"/>
+</UXML>

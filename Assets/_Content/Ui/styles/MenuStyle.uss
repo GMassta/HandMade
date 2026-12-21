@@ -235,3 +235,120 @@
     font-size: 28px;
     -unity-font-style: bold;
 }
+
+.authors {
+    position: absolute;
+    left: 0;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    flex-grow: 1;
+    overflow: hidden;
+}
+
+.authors__background {
+    position: absolute;
+    left: 0;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgb(21, 56, 42);
+    -unity-background-scale-mode: scale-and-crop;
+}
+
+.authors__title {
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 54px;
+    height: 110px;
+    color: rgb(255, 246, 223);
+    font-size: 92px;
+    -unity-font-style: bold;
+    -unity-text-align: middle-center;
+    -unity-text-outline-width: 3px;
+    -unity-text-outline-color: rgba(16, 40, 31, 0.9);
+}
+
+.authors__viewport {
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 190px;
+    bottom: 150px;
+    overflow: hidden;
+}
+
+.authors__content {
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 0;
+    align-items: center;
+}
+
+.authors__role {
+    color: rgb(242, 169, 192);
+    font-size: 34px;
+    -unity-text-align: middle-center;
+    -unity-text-outline-width: 2px;
+    -unity-text-outline-color: rgba(16, 40, 31, 0.85);
+    white-space: normal;
+    margin-top: 46px;
+    margin-bottom: 6px;
+}
+
+.authors__name {
+    color: rgb(255, 246, 223);
+    font-size: 56px;
+    -unity-font-style: bold;
+    -unity-text-align: middle-center;
+    -unity-text-outline-width: 3px;
+    -unity-text-outline-color: rgba(16, 40, 31, 0.9);
+    white-space: normal;
+}
+
+.authors__thanks {
+    color: rgb(157, 193, 120);
+    font-size: 64px;
+    -unity-font-style: bold;
+    -unity-text-align: middle-center;
+    -unity-text-outline-width: 3px;
+    -unity-text-outline-color: rgba(16, 40, 31, 0.9);
+    white-space: normal;
+    margin-top: 90px;
+}
+
+.authors__back {
+    position: absolute;
+    right: 40px;
+    bottom: 34px;
+    width: 260px;
+    height: 78px;
+    padding: 0;
+    border-width: 0;
+    border-radius: 999px;
+    background-color: rgb(255, 246, 223);
+    color: rgb(29, 58, 95);
+    font-size: 40px;
+    -unity-font-style: bold;
+    -unity-text-align: middle-center;
+    cursor: link;
+    transition-property: background-color, color, scale, rotate;
+    transition-duration: 180ms;
+    transition-timing-function: ease-out-back;
+}
+
+.authors__back:hover {
+    background-color: rgb(157, 193, 120);
+    color: rgb(255, 255, 255);
+    scale: 1.05;
+    rotate: -1.5deg;
+}
+
+.authors__back:active {
+    background-color: rgb(142, 186, 99);
+    color: rgb(242, 247, 232);
+    scale: 0.96;
+    transition-duration: 70ms;
+}

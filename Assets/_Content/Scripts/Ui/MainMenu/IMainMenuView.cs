@@ -8,5 +8,7 @@ namespace _Content.Scripts.Ui.MainMenu
         event Action NewGameClicked;
         event Action LoadGameClicked;
         event Action SettingsClicked;
+        event Action AuthorClicked;
+        void SetContinueVisible(bool visible);
     }
 }

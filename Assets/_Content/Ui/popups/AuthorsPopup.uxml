@@ -1,0 +1,21 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" editor-extension-mode="False">
+    <Style src="../styles/MenuStyle.uss"/>
+    <ui:VisualElement name="authors" class="authors">
+        <ui:VisualElement name="background" picking-mode="Ignore" class="authors__background"/>
+        <ui:Label name="title" text="Авторы" picking-mode="Ignore" class="authors__title"/>
+        <ui:VisualElement name="viewport" picking-mode="Ignore" class="authors__viewport">
+            <ui:VisualElement name="content" picking-mode="Ignore" class="authors__content">
+                <ui:Label text="Идея и геймдизайн" picking-mode="Ignore" class="authors__role"/>
+                <ui:Label text="GMassta" picking-mode="Ignore" class="authors__name"/>
+                <ui:Label text="Программирование" picking-mode="Ignore" class="authors__role"/>
+                <ui:Label text="GMassta" picking-mode="Ignore" class="authors__name"/>
+                <ui:Label text="Арт и интерфейс" picking-mode="Ignore" class="authors__role"/>
+                <ui:Label text="GMassta" picking-mode="Ignore" class="authors__name"/>
+                <ui:Label text="Звук и музыка" picking-mode="Ignore" class="authors__role"/>
+                <ui:Label text="GMassta" picking-mode="Ignore" class="authors__name"/>
+                <ui:Label text="Спасибо, что играли!" picking-mode="Ignore" class="authors__thanks"/>
+            </ui:VisualElement>
+        </ui:VisualElement>
+        <ui:Button name="btn-back" text="Назад" class="authors__back"/>
+    </ui:VisualElement>
+</ui:UXML>

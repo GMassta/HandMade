@@ -1,0 +1,374 @@
+.game-window {
+    flex-grow: 1;
+}
+
+.pause-menu {
+    position: absolute;
+    left: 0;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    flex-grow: 1;
+    align-items: center;
+    justify-content: center;
+    background-color: rgba(21, 56, 42, 0.62);
+}
+
+.pause-menu__card {
+    rotate: -4deg;
+    transition-property: rotate, scale;
+    transition-duration: 260ms;
+    transition-timing-function: ease-out-back;
+}
+
+.pause-menu__card:hover {
+    rotate: -2.5deg;
+    scale: 1.02;
+}
+
+.pause-menu__card-shadow {
+    position: absolute;
+    left: 0;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    translate: 8px 14px;
+    border-radius: 40px;
+    background-color: rgba(37, 68, 50, 0.28);
+}
+
+.pause-menu__card-shadow--soft {
+    translate: 0 24px;
+    scale: 1.03;
+    background-color: rgba(37, 68, 50, 0.14);
+}
+
+.pause-menu__card-body {
+    width: 400px;
+    padding: 34px 30px;
+    border-radius: 36px;
+    background-color: rgb(255, 246, 223);
+}
+
+.pause-menu__stitches {
+    position: absolute;
+    left: 12px;
+    top: 12px;
+    right: 12px;
+    bottom: 12px;
+}
+
+.pause-menu__stitch {
+    position: absolute;
+}
+
+.pause-menu__stitch--top {
+    left: 30px;
+    right: 30px;
+    top: 0;
+    height: 4px;
+    background-image: linear-gradient(90deg, rgb(242, 169, 192) 0%, rgb(242, 169, 192) 58%, rgba(242, 169, 192, 0) 58%, rgba(242, 169, 192, 0) 100%);
+    background-size: 24px 4px;
+    background-repeat: repeat-x;
+}
+
+.pause-menu__stitch--bottom {
+    left: 30px;
+    right: 30px;
+    bottom: 0;
+    height: 4px;
+    background-image: linear-gradient(90deg, rgb(242, 169, 192) 0%, rgb(242, 169, 192) 58%, rgba(242, 169, 192, 0) 58%, rgba(242, 169, 192, 0) 100%);
+    background-size: 24px 4px;
+    background-repeat: repeat-x;
+}
+
+.pause-menu__stitch--left {
+    top: 30px;
+    bottom: 30px;
+    left: 0;
+    width: 4px;
+    background-image: linear-gradient(180deg, rgb(242, 169, 192) 0%, rgb(242, 169, 192) 58%, rgba(242, 169, 192, 0) 58%, rgba(242, 169, 192, 0) 100%);
+    background-size: 4px 24px;
+    background-repeat: repeat-y;
+}
+
+.pause-menu__stitch--right {
+    top: 30px;
+    bottom: 30px;
+    right: 0;
+    width: 4px;
+    background-image: linear-gradient(180deg, rgb(242, 169, 192) 0%, rgb(242, 169, 192) 58%, rgba(242, 169, 192, 0) 58%, rgba(242, 169, 192, 0) 100%);
+    background-size: 4px 24px;
+    background-repeat: repeat-y;
+}
+
+.pause-menu__stitch-corner {
+    position: absolute;
+    width: 16px;
+    height: 4px;
+    border-radius: 2px;
+    background-color: rgb(242, 169, 192);
+}
+
+.pause-menu__stitch-corner--tl {
+    left: 2px;
+    top: 8px;
+    rotate: -45deg;
+}
+
+.pause-menu__stitch-corner--tr {
+    right: 2px;
+    top: 8px;
+    rotate: 45deg;
+}
+
+.pause-menu__stitch-corner--bl {
+    left: 2px;
+    bottom: 8px;
+    rotate: 45deg;
+}
+
+.pause-menu__stitch-corner--br {
+    right: 2px;
+    bottom: 8px;
+    rotate: -45deg;
+}
+
+.pause-menu__button {
+    height: 74px;
+    margin: 3px 0;
+    padding: 0;
+    border-top-width: 0;
+    border-right-width: 0;
+    border-bottom-width: 0;
+    border-left-width: 0;
+    border-top-left-radius: 999px;
+    border-top-right-radius: 999px;
+    border-bottom-right-radius: 999px;
+    border-bottom-left-radius: 999px;
+    background-color: rgba(157, 193, 120, 0);
+    color: rgb(29, 58, 95);
+    font-size: 40px;
+    -unity-font-style: bold;
+    -unity-text-align: middle-center;
+    cursor: link;
+    transition-property: background-color, color, scale;
+    transition-duration: 180ms;
+    transition-timing-function: ease-out-back;
+}
+
+.pause-menu__button:hover {
+    background-color: rgb(157, 193, 120);
+    color: rgb(255, 255, 255);
+    scale: 1.05;
+}
+
+.pause-menu__button:active {
+    background-color: rgb(142, 186, 99);
+    color: rgb(242, 247, 232);
+    scale: 0.96;
+    transition-duration: 70ms;
+}
+
+.end-game {
+    position: absolute;
+    left: 0;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    flex-grow: 1;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    background-color: rgb(18, 44, 34);
+    background-image: linear-gradient(155deg, rgb(16, 40, 31) 0%, rgb(28, 66, 49) 42%, rgb(52, 62, 40) 78%, rgb(74, 58, 38) 100%);
+    opacity: 1;
+    transition-property: opacity;
+    transition-duration: 320ms;
+    transition-timing-function: ease-out;
+}
+
+.end-game--hidden {
+    opacity: 0;
+}
+
+.end-game__glow {
+    position: absolute;
+    left: -10%;
+    top: -35%;
+    width: 120%;
+    height: 95%;
+    rotate: -8deg;
+    opacity: 0.55;
+    background-image: linear-gradient(180deg, rgba(242, 169, 192, 0.24) 0%, rgba(226, 195, 167, 0.15) 38%, rgba(157, 193, 120, 0) 100%);
+}
+
+.end-game__haze {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    height: 45%;
+    background-image: linear-gradient(0deg, rgba(74, 58, 38, 0.55) 0%, rgba(74, 58, 38, 0) 100%);
+}
+
+.end-game__frame {
+    position: absolute;
+    left: 34px;
+    top: 34px;
+    right: 34px;
+    bottom: 34px;
+}
+
+.end-game__stitch {
+    position: absolute;
+}
+
+.end-game__stitch--top {
+    left: 44px;
+    right: 44px;
+    top: 0;
+    height: 4px;
+    background-image: linear-gradient(90deg, rgba(242, 169, 192, 0.75) 0%, rgba(242, 169, 192, 0.75) 58%, rgba(242, 169, 192, 0) 58%, rgba(242, 169, 192, 0) 100%);
+    background-size: 26px 4px;
+    background-repeat: repeat-x;
+}
+
+.end-game__stitch--bottom {
+    left: 44px;
+    right: 44px;
+    bottom: 0;
+    height: 4px;
+    background-image: linear-gradient(90deg, rgba(242, 169, 192, 0.75) 0%, rgba(242, 169, 192, 0.75) 58%, rgba(242, 169, 192, 0) 58%, rgba(242, 169, 192, 0) 100%);
+    background-size: 26px 4px;
+    background-repeat: repeat-x;
+}
+
+.end-game__stitch--left {
+    top: 44px;
+    bottom: 44px;
+    left: 0;
+    width: 4px;
+    background-image: linear-gradient(180deg, rgba(242, 169, 192, 0.75) 0%, rgba(242, 169, 192, 0.75) 58%, rgba(242, 169, 192, 0) 58%, rgba(242, 169, 192, 0) 100%);
+    background-size: 4px 26px;
+    background-repeat: repeat-y;
+}
+
+.end-game__stitch--right {
+    top: 44px;
+    bottom: 44px;
+    right: 0;
+    width: 4px;
+    background-image: linear-gradient(180deg, rgba(242, 169, 192, 0.75) 0%, rgba(242, 169, 192, 0.75) 58%, rgba(242, 169, 192, 0) 58%, rgba(242, 169, 192, 0) 100%);
+    background-size: 4px 26px;
+    background-repeat: repeat-y;
+}
+
+.end-game__corner {
+    position: absolute;
+    width: 22px;
+    height: 4px;
+    border-radius: 2px;
+    background-color: rgba(242, 169, 192, 0.9);
+}
+
+.end-game__corner--tl {
+    left: 2px;
+    top: 10px;
+    rotate: -45deg;
+}
+
+.end-game__corner--tr {
+    right: 2px;
+    top: 10px;
+    rotate: 45deg;
+}
+
+.end-game__corner--bl {
+    left: 2px;
+    bottom: 10px;
+    rotate: 45deg;
+}
+
+.end-game__corner--br {
+    right: 2px;
+    bottom: 10px;
+    rotate: -45deg;
+}
+
+.end-game__content {
+    align-items: center;
+    justify-content: center;
+    width: 900px;
+    max-width: 86%;
+    opacity: 1;
+    translate: 0 0;
+    scale: 1 1;
+    transition-property: opacity, translate, scale;
+    transition-duration: 420ms;
+    transition-timing-function: ease-out-back;
+}
+
+.end-game__content--hidden {
+    opacity: 0;
+    translate: 0 46px;
+    scale: 0.94 0.94;
+}
+
+.end-game__title {
+    color: rgb(255, 246, 223);
+    font-size: 104px;
+    -unity-font-style: bold;
+    -unity-text-align: middle-center;
+    white-space: normal;
+    margin-bottom: 18px;
+}
+
+.end-game__divider {
+    width: 260px;
+    height: 4px;
+    border-radius: 2px;
+    margin-bottom: 26px;
+    background-image: linear-gradient(90deg, rgba(242, 169, 192, 0) 0%, rgb(242, 169, 192) 22%, rgb(226, 195, 167) 78%, rgba(226, 195, 167, 0) 100%);
+}
+
+.end-game__message {
+    width: 760px;
+    max-width: 100%;
+    color: rgb(226, 195, 167);
+    font-size: 38px;
+    -unity-text-align: middle-center;
+    white-space: normal;
+    margin-bottom: 46px;
+}
+
+.end-game__button {
+    width: 360px;
+    height: 88px;
+    padding: 0;
+    border-width: 0;
+    border-radius: 999px;
+    background-color: rgb(255, 246, 223);
+    color: rgb(29, 58, 95);
+    font-size: 44px;
+    -unity-font-style: bold;
+    -unity-text-align: middle-center;
+    cursor: link;
+    transition-property: background-color, color, scale, rotate;
+    transition-duration: 180ms;
+    transition-timing-function: ease-out-back;
+}
+
+.end-game__button:hover {
+    background-color: rgb(157, 193, 120);
+    color: rgb(255, 255, 255);
+    scale: 1.05;
+    rotate: -1.5deg;
+}
+
+.end-game__button:active {
+    background-color: rgb(142, 186, 99);
+    color: rgb(242, 247, 232);
+    scale: 0.96;
+    transition-duration: 70ms;
+}

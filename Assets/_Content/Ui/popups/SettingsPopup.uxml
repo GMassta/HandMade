@@ -1,0 +1,53 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" editor-extension-mode="False">
+    <Style src="../styles/SettingsStyle.uss"/>
+    <ui:VisualElement name="settings" class="settings">
+        <ui:VisualElement name="card" class="settings__card">
+            <ui:VisualElement picking-mode="Ignore" class="settings__card-shadow settings__card-shadow--soft"/>
+            <ui:VisualElement picking-mode="Ignore" class="settings__card-shadow"/>
+            <ui:VisualElement class="settings__card-body">
+                <ui:VisualElement picking-mode="Ignore" class="settings__stitches">
+                    <ui:VisualElement picking-mode="Ignore" class="settings__stitch settings__stitch--top"/>
+                    <ui:VisualElement picking-mode="Ignore" class="settings__stitch settings__stitch--bottom"/>
+                    <ui:VisualElement picking-mode="Ignore" class="settings__stitch settings__stitch--left"/>
+                    <ui:VisualElement picking-mode="Ignore" class="settings__stitch settings__stitch--right"/>
+                </ui:VisualElement>
+                <ui:Label name="title" text="Настройки" picking-mode="Ignore" class="settings__title"/>
+                <ui:ScrollView name="rows" class="settings__rows" vertical-scroller-visibility="Auto">
+                    <ui:VisualElement class="settings__row">
+                        <ui:VisualElement class="settings__row-head">
+                            <ui:Label text="Громкость музыки" picking-mode="Ignore" class="settings__label"/>
+                            <ui:Label name="music-value" text="80%" picking-mode="Ignore" class="settings__value"/>
+                        </ui:VisualElement>
+                        <ui:Slider name="music-volume" low-value="0" high-value="1" value="0.8" show-input-field="false" class="settings__slider"/>
+                    </ui:VisualElement>
+                    <ui:VisualElement class="settings__row">
+                        <ui:VisualElement class="settings__row-head">
+                            <ui:Label text="Громкость звуков" picking-mode="Ignore" class="settings__label"/>
+                            <ui:Label name="sfx-value" text="80%" picking-mode="Ignore" class="settings__value"/>
+                        </ui:VisualElement>
+                        <ui:Slider name="sfx-volume" low-value="0" high-value="1" value="0.8" show-input-field="false" class="settings__slider"/>
+                    </ui:VisualElement>
+                    <ui:VisualElement class="settings__row">
+                        <ui:VisualElement class="settings__row-head">
+                            <ui:Label text="Сглаживание" picking-mode="Ignore" class="settings__label"/>
+                        </ui:VisualElement>
+                        <ui:VisualElement class="settings__segments">
+                            <ui:Button name="aa-off" text="Выкл" class="settings__segment"/>
+                            <ui:Button name="aa-x2" text="2x" class="settings__segment"/>
+                            <ui:Button name="aa-x4" text="4x" class="settings__segment"/>
+                            <ui:Button name="aa-x8" text="8x" class="settings__segment settings__segment--last"/>
+                        </ui:VisualElement>
+                    </ui:VisualElement>
+                    <ui:VisualElement class="settings__switch-row">
+                        <ui:Label text="Постэффекты" picking-mode="Ignore" class="settings__label"/>
+                        <ui:Toggle name="post-effects" value="true" class="settings__toggle"/>
+                    </ui:VisualElement>
+                </ui:ScrollView>
+                <ui:VisualElement class="settings__buttons">
+                    <ui:Button name="btn-accept" text="Принять" class="settings__accept"/>
+                    <ui:Button name="btn-exit" text="Выйти" class="settings__exit"/>
+                </ui:VisualElement>
+            </ui:VisualElement>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

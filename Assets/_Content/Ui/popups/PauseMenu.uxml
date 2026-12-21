@@ -1,34 +1,24 @@
-<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" editor-extension-mode="False">
-    <Style src="project://database/Assets/_Content/Ui/styles/GameStyle.uss?fileID=7433441132597879392&amp;guid=7bf7af756dbdd8d4db903bb6c0abd9b7&amp;type=3#GameStyle"/>
-    <ui:VisualElement style="flex-grow: 1; align-items: center; align-self: stretch; justify-content: center; background-color: rgba(0, 0, 0, 0.52);">
-        <ui:VisualElement name="panel" class="panel popup_day_end pause_panel">
-            <ui:VisualElement name="header" class="panel_header">
-                <ui:Label text="Settings" name="title-label" class="title_label">
-                    <Bindings>
-                        <UnityEngine.Localization.LocalizedString property="text" table="GUID:30902331897bbb7478dded8c586b27ab" entry="Id(16278114005934080)"/>
-                    </Bindings>
-                </ui:Label>
-            </ui:VisualElement>
-            <ui:VisualElement name="content" class="panel_content">
-                <ui:VisualElement name="buttons" style="height: 102px; align-items: center; justify-content: center; align-self: stretch; flex-direction: column; flex-grow: 1;">
-                    <ui:Button text="Resume" name="btn-resume" class="button">
-                        <Bindings>
-                            <UnityEngine.Localization.LocalizedString property="text" table="GUID:30902331897bbb7478dded8c586b27ab" entry="Id(2069973377019904)"/>
-                        </Bindings>
-                    </ui:Button>
-                    <ui:Button text="Load" name="btn-settings" class="button">
-                        <Bindings>
-                            <UnityEngine.Localization.LocalizedString property="text" table="GUID:30902331897bbb7478dded8c586b27ab" entry="Id(2068456498589696)"/>
-                        </Bindings>
-                    </ui:Button>
-                    <ui:Button text="Quit" name="btn-quit" class="button">
-                        <Bindings>
-                            <UnityEngine.Localization.LocalizedString property="text" table="GUID:30902331897bbb7478dded8c586b27ab" entry="Id(2068479122665472)"/>
-                        </Bindings>
-                    </ui:Button>
+<ui:UXML xmlns:ui="UnityEngine.UIElements" editor-extension-mode="False">
+    <Style src="../styles/GameWindow.uss"/>
+    <ui:VisualElement name="pause-menu" class="pause-menu">
+        <ui:VisualElement name="card" class="pause-menu__card">
+            <ui:VisualElement picking-mode="Ignore" class="pause-menu__card-shadow pause-menu__card-shadow--soft"/>
+            <ui:VisualElement picking-mode="Ignore" class="pause-menu__card-shadow"/>
+            <ui:VisualElement class="pause-menu__card-body">
+                <ui:VisualElement picking-mode="Ignore" class="pause-menu__stitches">
+                    <ui:VisualElement picking-mode="Ignore" class="pause-menu__stitch pause-menu__stitch--top"/>
+                    <ui:VisualElement picking-mode="Ignore" class="pause-menu__stitch pause-menu__stitch--bottom"/>
+                    <ui:VisualElement picking-mode="Ignore" class="pause-menu__stitch pause-menu__stitch--left"/>
+                    <ui:VisualElement picking-mode="Ignore" class="pause-menu__stitch pause-menu__stitch--right"/>
+                    <ui:VisualElement picking-mode="Ignore" class="pause-menu__stitch-corner pause-menu__stitch-corner--tl"/>
+                    <ui:VisualElement picking-mode="Ignore" class="pause-menu__stitch-corner pause-menu__stitch-corner--tr"/>
+                    <ui:VisualElement picking-mode="Ignore" class="pause-menu__stitch-corner pause-menu__stitch-corner--bl"/>
+                    <ui:VisualElement picking-mode="Ignore" class="pause-menu__stitch-corner pause-menu__stitch-corner--br"/>
                 </ui:VisualElement>
+                <ui:Button name="btn-resume" text="Продолжить" class="pause-menu__button"/>
+                <ui:Button name="btn-settings" text="Настройки" class="pause-menu__button"/>
+                <ui:Button name="btn-quit" text="Выход" class="pause-menu__button"/>
             </ui:VisualElement>
-            <ui:VisualElement name="floor" class="panel_floor"/>
         </ui:VisualElement>
     </ui:VisualElement>
 </ui:UXML>

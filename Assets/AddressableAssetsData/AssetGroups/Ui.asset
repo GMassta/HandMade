@@ -15,13 +15,38 @@ MonoBehaviour:
   m_GroupName: Ui
   m_GUID: 1743f20fc1b874242a9b5eb1665194da
   m_SerializeEntries:
-  - m_GUID: dcd223754098c4c43b54ec9e6d3cd858
-    m_Address: Core/Loading
+  - m_GUID: 221fc8cb6ded462d85a8ecb6160113d0
+    m_Address: Ui/windows/GameWindow
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 4df43cf5ff1126e4e9820a1d8978e439
     m_Address: Ui/windows/MainMenu
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 8441f386c1664de5bfebccf2b6ea1a65
+    m_Address: Ui/popups/AuthorsPopup
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 8705327482d64a94b5afb5ece7508ebc
+    m_Address: Ui/popups/SettingsPopup
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: dcd223754098c4c43b54ec9e6d3cd858
+    m_Address: Core/Loading
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: ea3ffca3ef6a4335b8cdde72f0f4ee9c
+    m_Address: Ui/popups/GameEndPopup
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: f2638d5b8d7e17942a69a83d6f26c028
+    m_Address: Ui/popups/PauseMenu
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0

@@ -18,6 +18,7 @@ namespace Core.Ui
         private IPresenter _currentLoading;
 
         private IReadOnlyDictionary<UILayer, VisualElement> Layers => _rootProvider.Layers;
+        public IPopupPresenter TopPopup => _popupStack.Count > 0 ? _popupStack.Peek() : null;
 
         public UiService(IWindowFactory factory, IUIRootProvider rootProvider)
         {
