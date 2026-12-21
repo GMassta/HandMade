@@ -298,7 +298,7 @@
     height: 78px;
     padding: 0;
     border-width: 3px;
-    border-radius: 999px;
+    border-radius: 20px;
     font-size: 38px;
     -unity-font-style: bold;
     -unity-text-align: middle-center;

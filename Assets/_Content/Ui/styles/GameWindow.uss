@@ -138,14 +138,8 @@
     height: 74px;
     margin: 3px 0;
     padding: 0;
-    border-top-width: 0;
-    border-right-width: 0;
-    border-bottom-width: 0;
-    border-left-width: 0;
-    border-top-left-radius: 999px;
-    border-top-right-radius: 999px;
-    border-bottom-right-radius: 999px;
-    border-bottom-left-radius: 999px;
+    border-width: 0;
+    border-radius: 20px;
     background-color: rgba(157, 193, 120, 0);
     color: rgb(29, 58, 95);
     font-size: 40px;
@@ -347,7 +341,7 @@
     height: 88px;
     padding: 0;
     border-width: 0;
-    border-radius: 999px;
+    border-radius: 20px;
     background-color: rgb(255, 246, 223);
     color: rgb(29, 58, 95);
     font-size: 44px;
