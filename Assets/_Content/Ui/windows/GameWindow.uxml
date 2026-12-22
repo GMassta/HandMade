@@ -1,4 +1,41 @@
-<UXML xmlns:ui="UnityEngine.UIElements" editor-extension-mode="False">
-    <Style src="../styles/GameWindow.uss"/>
-    <ui:VisualElement name="game-window" class="game-window" picking-mode="Ignore"/>
+<UXML xmlns:ui="UnityEngine.UIElements">
+    <Style src="../styles/GameWindow.uss" />
+    <ui:VisualElement name="GameWindowRoot" class="game-window" picking-mode="Ignore">
+        <ui:VisualElement name="ZoneBar" class="zone-bar" picking-mode="Ignore">
+            <ui:VisualElement name="ZonePanel" class="zone-panel" picking-mode="Ignore">
+                <ui:Button name="ZoneEntrance" class="zone-button">
+                    <ui:VisualElement class="zone-button__rail" picking-mode="Ignore" />
+                    <ui:VisualElement class="zone-button__key" picking-mode="Ignore">
+                        <ui:Label text="1" class="zone-button__key-text" picking-mode="Ignore" />
+                    </ui:VisualElement>
+                    <ui:VisualElement class="zone-button__caption" picking-mode="Ignore">
+                        <ui:Label text="ВХОД В ГАРАЖ" class="zone-button__title" picking-mode="Ignore" />
+                        <ui:Label text="приёмка и осмотр" class="zone-button__hint" picking-mode="Ignore" />
+                    </ui:VisualElement>
+                </ui:Button>
+                <ui:VisualElement class="zone-divider" picking-mode="Ignore" />
+                <ui:Button name="ZoneWorkbench" class="zone-button">
+                    <ui:VisualElement class="zone-button__rail" picking-mode="Ignore" />
+                    <ui:VisualElement class="zone-button__key" picking-mode="Ignore">
+                        <ui:Label text="2" class="zone-button__key-text" picking-mode="Ignore" />
+                    </ui:VisualElement>
+                    <ui:VisualElement class="zone-button__caption" picking-mode="Ignore">
+                        <ui:Label text="РАБОЧАЯ ЗОНА" class="zone-button__title" picking-mode="Ignore" />
+                        <ui:Label text="сборка велосипеда" class="zone-button__hint" picking-mode="Ignore" />
+                    </ui:VisualElement>
+                </ui:Button>
+                <ui:VisualElement class="zone-divider" picking-mode="Ignore" />
+                <ui:Button name="ZoneStorage" class="zone-button">
+                    <ui:VisualElement class="zone-button__rail" picking-mode="Ignore" />
+                    <ui:VisualElement class="zone-button__key" picking-mode="Ignore">
+                        <ui:Label text="3" class="zone-button__key-text" picking-mode="Ignore" />
+                    </ui:VisualElement>
+                    <ui:VisualElement class="zone-button__caption" picking-mode="Ignore">
+                        <ui:Label text="ПОЛКИ И ЗАКАЗЫ" class="zone-button__title" picking-mode="Ignore" />
+                        <ui:Label text="расходники и оборудование" class="zone-button__hint" picking-mode="Ignore" />
+                    </ui:VisualElement>
+                </ui:Button>
+            </ui:VisualElement>
+        </ui:VisualElement>
+    </ui:VisualElement>
 </UXML>

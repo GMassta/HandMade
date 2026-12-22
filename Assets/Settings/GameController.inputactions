@@ -7,6 +7,15 @@
             "id": "93ac7676-8b8d-4c23-b688-10b8602d0297",
             "actions": [
                 {
+                    "name": "Look",
+                    "type": "Value",
+                    "id": "1c25e8c8-71d7-4f16-8478-85915da31e35",
+                    "expectedControlType": "Vector2",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": true
+                },
+                {
                     "name": "Action",
                     "type": "Button",
                     "id": "45f55856-d882-4a06-8f4c-34427dfe1c97",
@@ -32,6 +41,33 @@
                     "processors": "",
                     "interactions": "",
                     "initialStateCheck": true
+                },
+                {
+                    "name": "Zone1",
+                    "type": "Button",
+                    "id": "8b4ab5c6-e6aa-46bc-a05e-894fbcb9cb6d",
+                    "expectedControlType": "",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false
+                },
+                {
+                    "name": "Zone2",
+                    "type": "Button",
+                    "id": "864c830b-3e1f-4703-9ced-d6c7fc207eea",
+                    "expectedControlType": "",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false
+                },
+                {
+                    "name": "Zone3",
+                    "type": "Button",
+                    "id": "1fbc4495-4f14-4508-af93-264f08d663bd",
+                    "expectedControlType": "",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false
                 }
             ],
             "bindings": [
@@ -89,6 +125,50 @@
                     "action": "Zoom",
                     "isComposite": false,
                     "isPartOfComposite": true
+                },
+                {
+                    "name": "",
+                    "id": "f499bd32-cc41-40de-8f33-cadff728bffb",
+                    "path": "<Keyboard>/1",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "Zone1",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "5a2210b0-8694-48ba-91f3-3b4821686736",
+                    "path": "<Keyboard>/2",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "Zone2",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "1ac040f9-021e-4dcf-b5ad-44c50322e2fa",
+                    "path": "<Keyboard>/3",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "Zone3",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "b5c01953-ae0e-40b7-885a-1bac6d129210",
+                    "path": "<Mouse>/delta",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "Look",
+                    "isComposite": false,
+                    "isPartOfComposite": false
                 }
             ]
         }

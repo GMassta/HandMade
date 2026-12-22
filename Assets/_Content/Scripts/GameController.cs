@@ -93,6 +93,15 @@ public partial class @GameController: IInputActionCollection2, IDisposable
             ""id"": ""93ac7676-8b8d-4c23-b688-10b8602d0297"",
             ""actions"": [
                 {
+                    ""name"": ""Look"",
+                    ""type"": ""Value"",
+                    ""id"": ""1c25e8c8-71d7-4f16-8478-85915da31e35"",
+                    ""expectedControlType"": ""Vector2"",
+                    ""processors"": """",
+                    ""interactions"": """",
+                    ""initialStateCheck"": true
+                },
+                {
                     ""name"": ""Action"",
                     ""type"": ""Button"",
                     ""id"": ""45f55856-d882-4a06-8f4c-34427dfe1c97"",
@@ -118,6 +127,33 @@ public partial class @GameController: IInputActionCollection2, IDisposable
                     ""processors"": """",
                     ""interactions"": """",
                     ""initialStateCheck"": true
+                },
+                {
+                    ""name"": ""Zone1"",
+                    ""type"": ""Button"",
+                    ""id"": ""8b4ab5c6-e6aa-46bc-a05e-894fbcb9cb6d"",
+                    ""expectedControlType"": """",
+                    ""processors"": """",
+                    ""interactions"": """",
+                    ""initialStateCheck"": false
+                },
+                {
+                    ""name"": ""Zone2"",
+                    ""type"": ""Button"",
+                    ""id"": ""864c830b-3e1f-4703-9ced-d6c7fc207eea"",
+                    ""expectedControlType"": """",
+                    ""processors"": """",
+                    ""interactions"": """",
+                    ""initialStateCheck"": false
+                },
+                {
+                    ""name"": ""Zone3"",
+                    ""type"": ""Button"",
+                    ""id"": ""1fbc4495-4f14-4508-af93-264f08d663bd"",
+                    ""expectedControlType"": """",
+                    ""processors"": """",
+                    ""interactions"": """",
+                    ""initialStateCheck"": false
                 }
             ],
             ""bindings"": [
@@ -175,6 +211,50 @@ public partial class @GameController: IInputActionCollection2, IDisposable
                     ""action"": ""Zoom"",
                     ""isComposite"": false,
                     ""isPartOfComposite"": true
+                },
+                {
+                    ""name"": """",
+                    ""id"": ""f499bd32-cc41-40de-8f33-cadff728bffb"",
+                    ""path"": ""<Keyboard>/1"",
+                    ""interactions"": """",
+                    ""processors"": """",
+                    ""groups"": """",
+                    ""action"": ""Zone1"",
+                    ""isComposite"": false,
+                    ""isPartOfComposite"": false
+                },
+                {
+                    ""name"": """",
+                    ""id"": ""5a2210b0-8694-48ba-91f3-3b4821686736"",
+                    ""path"": ""<Keyboard>/2"",
+                    ""interactions"": """",
+                    ""processors"": """",
+                    ""groups"": """",
+                    ""action"": ""Zone2"",
+                    ""isComposite"": false,
+                    ""isPartOfComposite"": false
+                },
+                {
+                    ""name"": """",
+                    ""id"": ""1ac040f9-021e-4dcf-b5ad-44c50322e2fa"",
+                    ""path"": ""<Keyboard>/3"",
+                    ""interactions"": """",
+                    ""processors"": """",
+                    ""groups"": """",
+                    ""action"": ""Zone3"",
+                    ""isComposite"": false,
+                    ""isPartOfComposite"": false
+                },
+                {
+                    ""name"": """",
+                    ""id"": ""b5c01953-ae0e-40b7-885a-1bac6d129210"",
+                    ""path"": ""<Mouse>/delta"",
+                    ""interactions"": """",
+                    ""processors"": """",
+                    ""groups"": """",
+                    ""action"": ""Look"",
+                    ""isComposite"": false,
+                    ""isPartOfComposite"": false
                 }
             ]
         }
@@ -183,9 +263,13 @@ public partial class @GameController: IInputActionCollection2, IDisposable
 }");
         // Controll
         m_Controll = asset.FindActionMap("Controll", throwIfNotFound: true);
+        m_Controll_Look = m_Controll.FindAction("Look", throwIfNotFound: true);
         m_Controll_Action = m_Controll.FindAction("Action", throwIfNotFound: true);
         m_Controll_Alternative = m_Controll.FindAction("Alternative", throwIfNotFound: true);
         m_Controll_Zoom = m_Controll.FindAction("Zoom", throwIfNotFound: true);
+        m_Controll_Zone1 = m_Controll.FindAction("Zone1", throwIfNotFound: true);
+        m_Controll_Zone2 = m_Controll.FindAction("Zone2", throwIfNotFound: true);
+        m_Controll_Zone3 = m_Controll.FindAction("Zone3", throwIfNotFound: true);
     }
 
     ~@GameController()
@@ -266,9 +350,13 @@ public partial class @GameController: IInputActionCollection2, IDisposable
     // Controll
     private readonly InputActionMap m_Controll;
     private List<IControllActions> m_ControllActionsCallbackInterfaces = new List<IControllActions>();
+    private readonly InputAction m_Controll_Look;
     private readonly InputAction m_Controll_Action;
     private readonly InputAction m_Controll_Alternative;
     private readonly InputAction m_Controll_Zoom;
+    private readonly InputAction m_Controll_Zone1;
+    private readonly InputAction m_Controll_Zone2;
+    private readonly InputAction m_Controll_Zone3;
     /// <summary>
     /// Provides access to input actions defined in input action map "Controll".
     /// </summary>
@@ -281,6 +369,10 @@ public partial class @GameController: IInputActionCollection2, IDisposable
         /// </summary>
         public ControllActions(@GameController wrapper) { m_Wrapper = wrapper; }
         /// <summary>
+        /// Provides access to the underlying input action "Controll/Look".
+        /// </summary>
+        public InputAction @Look => m_Wrapper.m_Controll_Look;
+        /// <summary>
         /// Provides access to the underlying input action "Controll/Action".
         /// </summary>
         public InputAction @Action => m_Wrapper.m_Controll_Action;
@@ -292,6 +384,18 @@ public partial class @GameController: IInputActionCollection2, IDisposable
         /// Provides access to the underlying input action "Controll/Zoom".
         /// </summary>
         public InputAction @Zoom => m_Wrapper.m_Controll_Zoom;
+        /// <summary>
+        /// Provides access to the underlying input action "Controll/Zone1".
+        /// </summary>
+        public InputAction @Zone1 => m_Wrapper.m_Controll_Zone1;
+        /// <summary>
+        /// Provides access to the underlying input action "Controll/Zone2".
+        /// </summary>
+        public InputAction @Zone2 => m_Wrapper.m_Controll_Zone2;
+        /// <summary>
+        /// Provides access to the underlying input action "Controll/Zone3".
+        /// </summary>
+        public InputAction @Zone3 => m_Wrapper.m_Controll_Zone3;
         /// <summary>
         /// Provides access to the underlying input action map instance.
         /// </summary>
@@ -318,6 +422,9 @@ public partial class @GameController: IInputActionCollection2, IDisposable
         {
             if (instance == null || m_Wrapper.m_ControllActionsCallbackInterfaces.Contains(instance)) return;
             m_Wrapper.m_ControllActionsCallbackInterfaces.Add(instance);
+            @Look.started += instance.OnLook;
+            @Look.performed += instance.OnLook;
+            @Look.canceled += instance.OnLook;
             @Action.started += instance.OnAction;
             @Action.performed += instance.OnAction;
             @Action.canceled += instance.OnAction;
@@ -327,6 +434,15 @@ public partial class @GameController: IInputActionCollection2, IDisposable
             @Zoom.started += instance.OnZoom;
             @Zoom.performed += instance.OnZoom;
             @Zoom.canceled += instance.OnZoom;
+            @Zone1.started += instance.OnZone1;
+            @Zone1.performed += instance.OnZone1;
+            @Zone1.canceled += instance.OnZone1;
+            @Zone2.started += instance.OnZone2;
+            @Zone2.performed += instance.OnZone2;
+            @Zone2.canceled += instance.OnZone2;
+            @Zone3.started += instance.OnZone3;
+            @Zone3.performed += instance.OnZone3;
+            @Zone3.canceled += instance.OnZone3;
         }
 
         /// <summary>
@@ -338,6 +454,9 @@ public partial class @GameController: IInputActionCollection2, IDisposable
         /// <seealso cref="ControllActions" />
         private void UnregisterCallbacks(IControllActions instance)
         {
+            @Look.started -= instance.OnLook;
+            @Look.performed -= instance.OnLook;
+            @Look.canceled -= instance.OnLook;
             @Action.started -= instance.OnAction;
             @Action.performed -= instance.OnAction;
             @Action.canceled -= instance.OnAction;
@@ -347,6 +466,15 @@ public partial class @GameController: IInputActionCollection2, IDisposable
             @Zoom.started -= instance.OnZoom;
             @Zoom.performed -= instance.OnZoom;
             @Zoom.canceled -= instance.OnZoom;
+            @Zone1.started -= instance.OnZone1;
+            @Zone1.performed -= instance.OnZone1;
+            @Zone1.canceled -= instance.OnZone1;
+            @Zone2.started -= instance.OnZone2;
+            @Zone2.performed -= instance.OnZone2;
+            @Zone2.canceled -= instance.OnZone2;
+            @Zone3.started -= instance.OnZone3;
+            @Zone3.performed -= instance.OnZone3;
+            @Zone3.canceled -= instance.OnZone3;
         }
 
         /// <summary>
@@ -388,6 +516,13 @@ public partial class @GameController: IInputActionCollection2, IDisposable
     public interface IControllActions
     {
         /// <summary>
+        /// Method invoked when associated input action "Look" is either <see cref="UnityEngine.InputSystem.InputAction.started" />, <see cref="UnityEngine.InputSystem.InputAction.performed" /> or <see cref="UnityEngine.InputSystem.InputAction.canceled" />.
+        /// </summary>
+        /// <seealso cref="UnityEngine.InputSystem.InputAction.started" />
+        /// <seealso cref="UnityEngine.InputSystem.InputAction.performed" />
+        /// <seealso cref="UnityEngine.InputSystem.InputAction.canceled" />
+        void OnLook(InputAction.CallbackContext context);
+        /// <summary>
         /// Method invoked when associated input action "Action" is either <see cref="UnityEngine.InputSystem.InputAction.started" />, <see cref="UnityEngine.InputSystem.InputAction.performed" /> or <see cref="UnityEngine.InputSystem.InputAction.canceled" />.
         /// </summary>
         /// <seealso cref="UnityEngine.InputSystem.InputAction.started" />
@@ -408,5 +543,26 @@ public partial class @GameController: IInputActionCollection2, IDisposable
         /// <seealso cref="UnityEngine.InputSystem.InputAction.performed" />
         /// <seealso cref="UnityEngine.InputSystem.InputAction.canceled" />
         void OnZoom(InputAction.CallbackContext context);
+        /// <summary>
+        /// Method invoked when associated input action "Zone1" is either <see cref="UnityEngine.InputSystem.InputAction.started" />, <see cref="UnityEngine.InputSystem.InputAction.performed" /> or <see cref="UnityEngine.InputSystem.InputAction.canceled" />.
+        /// </summary>
+        /// <seealso cref="UnityEngine.InputSystem.InputAction.started" />
+        /// <seealso cref="UnityEngine.InputSystem.InputAction.performed" />
+        /// <seealso cref="UnityEngine.InputSystem.InputAction.canceled" />
+        void OnZone1(InputAction.CallbackContext context);
+        /// <summary>
+        /// Method invoked when associated input action "Zone2" is either <see cref="UnityEngine.InputSystem.InputAction.started" />, <see cref="UnityEngine.InputSystem.InputAction.performed" /> or <see cref="UnityEngine.InputSystem.InputAction.canceled" />.
+        /// </summary>
+        /// <seealso cref="UnityEngine.InputSystem.InputAction.started" />
+        /// <seealso cref="UnityEngine.InputSystem.InputAction.performed" />
+        /// <seealso cref="UnityEngine.InputSystem.InputAction.canceled" />
+        void OnZone2(InputAction.CallbackContext context);
+        /// <summary>
+        /// Method invoked when associated input action "Zone3" is either <see cref="UnityEngine.InputSystem.InputAction.started" />, <see cref="UnityEngine.InputSystem.InputAction.performed" /> or <see cref="UnityEngine.InputSystem.InputAction.canceled" />.
+        /// </summary>
+        /// <seealso cref="UnityEngine.InputSystem.InputAction.started" />
+        /// <seealso cref="UnityEngine.InputSystem.InputAction.performed" />
+        /// <seealso cref="UnityEngine.InputSystem.InputAction.canceled" />
+        void OnZone3(InputAction.CallbackContext context);
     }
 }

@@ -1,5 +1,186 @@
 .game-window {
     flex-grow: 1;
+    --steel-void: rgb(11, 15, 19);
+    --steel-panel: rgba(18, 24, 30, 0.92);
+    --steel-surface: rgb(30, 39, 47);
+    --steel-raised: rgb(38, 50, 60);
+    --steel-edge: rgb(48, 63, 75);
+    --steel-edge-hot: rgb(74, 104, 122);
+    --text-bright: rgb(233, 240, 244);
+    --text-dim: rgb(136, 154, 166);
+    --amber: rgb(255, 157, 46);
+    --amber-deep: rgb(122, 68, 12);
+    --cyan: rgb(56, 201, 245);
+    --lime: rgb(198, 242, 78);
+    position: absolute;
+    left: 0;
+    top: 0;
+    right: 0;
+    bottom: 0;
+}
+
+.zone-bar {
+    position: relative;
+    width: 100%;
+    flex-direction: row;
+    justify-content: center;
+    padding-top: 18px;
+    padding-left: 16px;
+    padding-right: 16px;
+}
+
+.zone-panel {
+    flex-direction: row;
+    align-items: center;
+    background-color: var(--steel-panel);
+    border-width: 1px;
+    border-color: var(--steel-edge);
+    border-radius: 16px;
+    padding: 7px;
+}
+
+.zone-divider {
+    width: 1px;
+    height: 30px;
+    margin-left: 4px;
+    margin-right: 4px;
+    background-color: var(--steel-edge);
+}
+
+.zone-button {
+    flex-direction: row;
+    align-items: center;
+    background-color: var(--steel-surface);
+    border-width: 1px;
+    border-color: var(--steel-void);
+    border-radius: 12px;
+    padding: 9px 16px 9px 11px;
+    margin: 0;
+    translate: 0 0;
+    scale: 1 1;
+    transition-property: background-color, border-color, translate, scale;
+    transition-duration: 130ms;
+    transition-timing-function: ease-out;
+}
+
+.zone-button__rail {
+    position: absolute;
+    top: 0;
+    left: 12px;
+    right: 12px;
+    height: 2px;
+    border-bottom-left-radius: 2px;
+    border-bottom-right-radius: 2px;
+    background-color: var(--amber);
+    opacity: 0;
+    transition-property: opacity;
+    transition-duration: 160ms;
+}
+
+.zone-button__key {
+    width: 30px;
+    height: 30px;
+    align-items: center;
+    justify-content: center;
+    margin-right: 12px;
+    background-color: var(--steel-void);
+    border-width: 1px;
+    border-color: var(--steel-edge);
+    border-radius: 9px;
+    transition-property: background-color, border-color;
+    transition-duration: 130ms;
+}
+
+.zone-button__key-text {
+    font-size: 15px;
+    -unity-font-style: bold;
+    -unity-text-align: middle-center;
+    color: var(--text-dim);
+    transition-property: color;
+    transition-duration: 130ms;
+}
+
+.zone-button__caption {
+    flex-direction: column;
+    justify-content: center;
+}
+
+.zone-button__title {
+    font-size: 13px;
+    -unity-font-style: bold;
+    -unity-text-align: middle-left;
+    white-space: nowrap;
+    color: var(--text-bright);
+    margin-bottom: 2px;
+    transition-property: color;
+    transition-duration: 130ms;
+}
+
+.zone-button__hint {
+    font-size: 10px;
+    -unity-text-align: middle-left;
+    white-space: nowrap;
+    color: var(--text-dim);
+    transition-property: color;
+    transition-duration: 130ms;
+}
+
+.zone-button:hover {
+    background-color: var(--steel-raised);
+    border-color: var(--steel-edge-hot);
+    translate: 0 -1px;
+}
+
+.zone-button:hover .zone-button__key {
+    border-color: var(--cyan);
+}
+
+.zone-button:hover .zone-button__key-text {
+    color: var(--cyan);
+}
+
+.zone-button:focus {
+    border-color: var(--cyan);
+}
+
+.zone-button:active {
+    scale: 0.97 0.97;
+    background-color: var(--steel-void);
+}
+
+.zone-button-active {
+    background-color: var(--steel-raised);
+    border-color: var(--amber-deep);
+    translate: 0 -2px;
+}
+
+.zone-button-active .zone-button__rail {
+    opacity: 1;
+}
+
+.zone-button-active .zone-button__key {
+    background-color: var(--amber);
+    border-color: var(--amber);
+}
+
+.zone-button-active .zone-button__key-text {
+    color: var(--steel-void);
+}
+
+.zone-button-active .zone-button__title {
+    color: var(--amber);
+}
+
+.zone-button-active .zone-button__hint {
+    color: var(--lime);
+}
+
+.zone-button-active:hover {
+    border-color: var(--amber);
+}
+
+.zone-button-active:hover .zone-button__key-text {
+    color: var(--steel-void);
 }
 
 .pause-menu {
