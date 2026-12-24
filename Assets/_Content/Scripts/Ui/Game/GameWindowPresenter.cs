@@ -10,8 +10,11 @@ namespace _Content.Scripts.Ui.Game
         public const string WindowId = "GameWindow";
         
         private readonly IZoneCameraService _zones;
-        
-        public GameWindowPresenter(IZoneCameraService zones) => _zones = zones;
+
+        public GameWindowPresenter(IZoneCameraService zones)
+        {
+            _zones = zones;
+        }
 
         public override UniTask ShowAsync(CancellationToken ct = default)
         {

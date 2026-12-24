@@ -14,16 +14,18 @@ namespace _Content.Scripts.Gameplay.GameZones
         private readonly GameController _input;
         private readonly IUiPointerFilter _pointer;
         private readonly IDragCursorService _cursor;
+        private readonly IPointerDragState _dragState;
         private bool _dragging;
 
-        public ZoneDragInputHandler(ZoneDragRig rig, IZoneCameraService zones, GameController input, 
-            IUiPointerFilter pointer, IDragCursorService cursor)
+        public ZoneDragInputHandler(ZoneDragRig rig, IZoneCameraService zones, GameController input,
+            IUiPointerFilter pointer, IDragCursorService cursor, IPointerDragState dragState)
         {
             _rig = rig;
             _zones = zones;
             _input = input;
             _cursor = cursor;
             _pointer = pointer;
+            _dragState = dragState;
         }
 
         public void Start()
@@ -44,6 +46,12 @@ namespace _Content.Scripts.Gameplay.GameZones
         
         public void Tick()
         {
+            if (_dragging && _dragState.IsDragging)
+            {
+                _dragging = false;
+                _cursor.Release();
+            }
+
             if (!_dragging || _zones.CurrentZone != ZoneId.Workbench)
                 return;
 
@@ -57,13 +65,11 @@ namespace _Content.Scripts.Gameplay.GameZones
         {
             _dragging = false;
             _cursor.Release();
-            if (zone == ZoneId.Workbench)
-                _rig.ResetToDefault();
         }
 
         private void OnDragStarted(InputAction.CallbackContext context)
         {
-            _dragging = !_pointer.IsOverUi();
+            _dragging = _zones.CurrentZone == ZoneId.Workbench && !_dragState.IsDragging && !_pointer.IsOverUi();
             if (_dragging)
                 _cursor.Capture();
         }

@@ -1,5 +1,6 @@
 using System;
 using System.Collections.Generic;
+using System.Linq;
 using System.Threading;
 using Core.Utils;
 using Cysharp.Threading.Tasks;
@@ -19,6 +20,8 @@ namespace Core.Ui
 
         private IReadOnlyDictionary<UILayer, VisualElement> Layers => _rootProvider.Layers;
         public IPopupPresenter TopPopup => _popupStack.Count > 0 ? _popupStack.Peek() : null;
+        
+        private bool HasModalPopup => _popupStack.Any(p => p is not INonModalPopupPresenter);
 
         public UiService(IWindowFactory factory, IUIRootProvider rootProvider)
         {
@@ -82,7 +85,7 @@ namespace Core.Ui
             if (presenter is not IPopupPresenter popupPresenter)
                 throw new InvalidOperationException($"Окно '{windowId}' зарегистрировано не как попап");
 
-            if (_popupStack.Count == 0)
+            if (presenter is not INonModalPopupPresenter)
                 Layers[UILayer.Main].style.display = DisplayStyle.None;
 
             Layers[UILayer.Popup].Add(presenter.View.Root);
@@ -105,7 +108,7 @@ namespace Core.Ui
             await presenter.HideAsync(ct);
             Layers[UILayer.Popup].Remove(presenter.View.Root);
 
-            if (_popupStack.Count == 0)
+            if (!HasModalPopup)
                 Layers[UILayer.Main].style.display = DisplayStyle.Flex;
         }
 

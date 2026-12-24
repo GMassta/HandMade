@@ -1,0 +1,13 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements">
+    <Style src="../styles/GameWindow.uss" />
+    <ui:VisualElement name="dialogue-root" class="dialogue-root" picking-mode="Ignore">
+        <ui:VisualElement name="dialogue-stack" class="dialogue-stack" picking-mode="Ignore">
+            <ui:Label name="speaker-label" class="speaker-tab" text="MABEL" picking-mode="Ignore" />
+            <ui:VisualElement name="dialogue-panel" class="dialogue-panel">
+                <ui:Label name="text-label" class="dialogue-text" text="How can I help you?" />
+            </ui:VisualElement>
+            <ui:Button name="continue-button" class="continue-button" text="далее" />
+            <ui:VisualElement name="options-container" class="options-container" picking-mode="Ignore" />
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

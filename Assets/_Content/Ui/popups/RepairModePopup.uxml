@@ -1,0 +1,6 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements">
+    <Style src="../styles/GameWindow.uss" />
+    <ui:VisualElement name="repair-root" class="repair-root" picking-mode="Ignore">
+        <ui:Button name="exit-button" class="exit-button" text="выйти из ремонта" />
+    </ui:VisualElement>
+</ui:UXML>

@@ -1,0 +1,10 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements">
+    <Style src="../styles/GameWindow.uss" />
+    <ui:VisualElement name="zone-navigation-root" class="zone-navigation-root" picking-mode="Ignore">
+        <ui:VisualElement name="zone-navigation-bar" class="zone-navigation-bar" picking-mode="Ignore">
+            <ui:Button name="zone-entrance" class="zone-button" text="1 · ворота" />
+            <ui:Button name="zone-workbench" class="zone-button" text="2 · верстак" />
+            <ui:Button name="zone-storage" class="zone-button" text="3 · склад" />
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

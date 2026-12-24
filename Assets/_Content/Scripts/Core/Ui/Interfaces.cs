@@ -78,4 +78,6 @@ namespace Core.Ui
     }
 
     public interface IPopupPresenter : IPresenter { }
+    
+    public interface INonModalPopupPresenter : IPopupPresenter { }
 }

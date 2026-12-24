@@ -8,15 +8,15 @@ namespace _Content.Scripts.Ui.Game
     public sealed class GameWindowView : ViewBase, IGameWindowView
     {
         public event Action<ZoneId> ZoneRequested;
-
+        
         private Button _entranceButton;
         private Button _workbenchButton;
         private Button _storageButton;
-
+        
         protected override void OnVisualAttached()
         {
-            _entranceButton = Root.Q<Button>("ZoneEntrance");
             _workbenchButton = Root.Q<Button>("ZoneWorkbench");
+            _entranceButton = Root.Q<Button>("ZoneEntrance");
             _storageButton = Root.Q<Button>("ZoneStorage");
 
             _entranceButton.clicked += () => ZoneRequested?.Invoke(ZoneId.Entrance);

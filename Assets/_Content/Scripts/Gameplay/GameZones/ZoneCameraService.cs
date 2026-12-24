@@ -11,18 +11,26 @@ namespace _Content.Scripts.Gameplay.GameZones
 
         private static readonly ZoneId[] AllZones = { ZoneId.Entrance, ZoneId.Workbench, ZoneId.Storage };
 
+        private readonly IZoneLockService _locks;
         private readonly ZoneCameraRig _rig;
         private ZoneId? _active;
 
         public ZoneId CurrentZone => _active ?? ZoneId.Entrance;
         public event Action<ZoneId> ZoneChanged;
 
-        public ZoneCameraService(ZoneCameraRig rig) => _rig = rig;
+        public ZoneCameraService(ZoneCameraRig rig, IZoneLockService locks)
+        {
+            _rig = rig;
+            _locks = locks;
+        }
 
         public void Start() => SwitchTo(ZoneId.Entrance);
 
         public void SwitchTo(ZoneId zone)
         {
+            if (_locks.IsLocked)
+                return;
+            
             if (_active == zone)
                 return;
 
